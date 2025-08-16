@@ -1,0 +1,15 @@
+id,type,category,description,action,private,comment,startTime,endTime,allDay,repeatRule,done,location,geolocation,addresseeID
+,reminder,Household-misc,septic tank drain,notify,TRUE,Next 2018,2015-04-22 00:00:00,2018-04-22 00:00:00,TRUE,DoY,,,,333
+,reminder,HealthAndWellbeing,turn mattress,notify,TRUE,over at easter,2017-03-25 00:00:00,2038-01-01 00:00:00,TRUE,DoQ,,,,
+,reminder,do bank accounts (OEM),receipts and CF,notify,TRUE,,2017-09-09 00:00:00,2038-01-01 00:00:00,TRUE,DoM,,,,
+,reminder,a weekly reminder,wash ,notify,TRUE,with soap and water,2017-09-09 00:00:00,2038-01-01 00:00:00,TRUE,DoW,,,,
+,,,,,,,,,,,,,,
+,RNdiary,FoodAndDrink-eatOut,Lunch out fri,drive,FALSE,,2017-09-08 12:15:00,2017-09-08 12:15:00,FALSE,once,,Norwich,NR2 5GN,753
+,RNdiary,HealthAndWellbeing,Fri yoga,drive,FALSE,weekly thing,2017-09-08 19:15:00,2017-09-08 20:30:00,FALSE,DoW,,Norwich,NR2 5GN,753
+,HNdiary,,bookgroup,drive to somewhere,FALSE,monthly thing,2017-09-08 19:15:00,2017-09-08 23:15:00,FALSE,DoM,,,,
+,RNdiary,Project-datakey,first thing,,FALSE,timetable,2017-08-07 08:30:00,2017-08-07 10:30:00,FALSE,weekday,,,,
+,RNdiary,Project-datakey,before lunch thing,,FALSE,timetable,2017-08-07 11:00:00,2017-08-07 12:30:00,FALSE,weekend,,,,
+,RNdiary,,annual event,helen makes it ,FALSE,www link here,2017-07-01 12:30:00,2017-07-01 13:30:00,FALSE,DoY,,kirstead,,
+,CNdiary,Children-nursery,C to nursery,drive,FALSE,,2017-09-05 09:00:00,2017-09-05 15:00:00,FALSE,DoW,,Hempnall,NR15 6GG,622
+,,,,,,,,,,,,,,
+,anniversary,,Uncle Bob wedding,ring him,FALSE,Married 1968,2017-09-09 00:00:00,2038-09-09 00:00:00,TRUE,DoY,,,,258

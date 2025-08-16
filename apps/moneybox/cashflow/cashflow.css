@@ -1,0 +1,61 @@
+/*
+    cashflow.css
+*/
+
+#items-container {
+	display: grid;
+	grid-gap: 10px;
+	grid-template-columns: auto auto ; /* 2 boxes wide  */
+    padding: 5px;
+}
+#items-container span {
+    height: 40px;
+    margin-top: 5px;
+}
+#items-container .open-modal-btn {
+    background: var(--colour4);
+    max-width: 60px;
+    border-radius: 5px;
+    border: none;
+    padding: 8px 16px;
+}
+
+#search-input {
+    margin-top: 5px;
+    height: 40px;
+    width: 100%;
+    border-style: solid;
+    border-left: 4px solid var(--colour2);
+}
+
+/* modal */
+.close-modal-btn {
+    background: var(--colour4);
+    border-radius: 5px;
+}
+.bb-modal-container.test {
+    animation: fadeNavMenuIn 1s;
+}
+.bb-modal-container legend {
+    font-weight: bold;
+}
+.bb-modal-content #update {
+    background: var(--colour2);
+}
+.bb-modal-content #delete {
+    background: var(--colour7);
+}
+.bb-input {
+    margin-top: 5px;
+    padding: 3px;
+    width: 100%;
+    height: 40px;
+    border-left: 2px solid var(--colour2);
+}
+.bb-select {
+    margin-top: 5px;
+    padding: 3px;
+    width: 100%;
+    height: 40px;
+    font-size: 2vh;
+}

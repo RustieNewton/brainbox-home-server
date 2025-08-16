@@ -1,0 +1,3 @@
+www-data ALL=(ALL) NOPASSWD: /bin/systemctl start shutdownButton.service
+www-data ALL=(ALL) NOPASSWD: /bin/systemctl stop shutdownButton.service
+www-data ALL=(ALL) NOPASSWD: /bin/systemctl restart shutdownButton.service

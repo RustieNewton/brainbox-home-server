@@ -1,0 +1,15 @@
+/*  fetch mb releases in a modal */
+.release-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+.release-item input {
+    margin-right: 10px;
+}
+

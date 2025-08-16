@@ -1,0 +1,3 @@
+# allow apache to use network tools
+www-data ALL	= NOPASSWD: /bin/netstat
+www-data ALL	= NOPASSWD: /usr/bin/nmap

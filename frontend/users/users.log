@@ -1,0 +1,705 @@
+Time: 17 Oct 2023 10:12:50. test line
+Time: 17 Oct 2023 10:13:24. starting to add new user
+Time: 17 Oct 2023 10:13:24. checking if command comes from administrator
+Time: 17 Oct 2023 10:13:24. it does, pressing on
+Time: 17 Oct 2023 10:13:24. checking if data is valid
+Time: 17 Oct 2023 10:13:24. it is fine, pressing on
+Time: 17 Oct 2023 10:13:24. home directory will will be Rupert_Bear
+Time: 17 Oct 2023 10:13:24. user directory filepath will be /srv/Rupert_Bear
+Time: 17 Oct 2023 10:13:24. checking for duplicate user
+Time: 17 Oct 2023 10:13:24. no duplicate user, pressing on
+Time: 17 Oct 2023 10:13:24. creating rysnc id, it is pKoC6vSY
+Time: 17 Oct 2023 10:13:24. Creating Defuse encrypted key
+Time: 17 Oct 2023 10:13:26. inserting user data
+Time: 17 Oct 2023 10:13:26. making user home directory on fs
+Time: 17 Oct 2023 10:13:26. mkdir failed, bailing out
+Time: 17 Oct 2023 10:34:17. starting to add new user
+Time: 17 Oct 2023 10:34:17. checking if command comes from administrator
+Time: 17 Oct 2023 10:34:17. it does, pressing on
+Time: 17 Oct 2023 10:34:17. checking if data is valid
+Time: 17 Oct 2023 10:34:17. it is fine, pressing on
+Time: 17 Oct 2023 10:34:17. home directory will will be Rupert_Bear
+Time: 17 Oct 2023 10:34:17. user directory filepath will be /srv/Rupert_Bear
+Time: 17 Oct 2023 10:34:17. checking for duplicate user
+Time: 17 Oct 2023 10:34:17. no duplicate user, pressing on
+Time: 17 Oct 2023 10:34:17. creating rysnc id, it is wbWpHPCH
+Time: 17 Oct 2023 10:34:17. Creating Defuse encrypted key
+Time: 17 Oct 2023 10:34:19. inserting user data
+Time: 17 Oct 2023 10:34:19. making user home directory on fs
+could not make directory at /srv/Rupert_Bear/downloads/copyToTheBox/
+Time: 17 Oct 2023 13:35:52. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 17 Oct 2023 13:35:52. starting to add new user
+Time: 17 Oct 2023 13:35:52. checking if command comes from administrator
+Time: 17 Oct 2023 13:35:52. it does, pressing on
+Time: 17 Oct 2023 13:35:52. checking if data is valid
+Time: 17 Oct 2023 13:35:52. it is fine, pressing on
+Time: 17 Oct 2023 13:35:52. home directory will will be Dummy_User
+Time: 17 Oct 2023 13:35:52. user directory filepath will be /srv/Dummy_User
+Time: 17 Oct 2023 13:35:52. checking for duplicate user
+Time: 17 Oct 2023 13:35:52. no duplicate user, pressing on
+Time: 17 Oct 2023 13:35:52. creating rysnc id, it is lHzJ2k0J
+Time: 17 Oct 2023 13:35:52. Creating Defuse encrypted key
+Time: 17 Oct 2023 13:35:54. inserting user data
+Time: 17 Oct 2023 13:35:54. finished inserting user data
+Time: 17 Oct 2023 13:35:54. making user home directory on fs
+Time: 17 Oct 2023 13:35:54. dir created ...
+Time: 17 Oct 2023 13:35:54. reading brainbox.ini for user and common directories
+Time: 17 Oct 2023 13:35:54. restarting rsync server
+Time: 17 Oct 2023 13:35:54. Tuesday, 17 October 2023 13:35 New user added by administrator, 
+	their name is Dummy User, 
+	temp password is password
+
+Time: 17 Oct 2023 14:13:44. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 17 Oct 2023 14:13:44. starting to add new user
+Time: 17 Oct 2023 14:13:44. checking if command comes from administrator
+Time: 17 Oct 2023 14:13:44. it does, pressing on
+Time: 17 Oct 2023 14:13:44. checking if data is valid
+Time: 17 Oct 2023 14:13:44. it is fine, pressing on
+Time: 17 Oct 2023 14:13:44. home directory will will be Dummy_User
+Time: 17 Oct 2023 14:13:44. user directory filepath will be /srv/Dummy_User
+Time: 17 Oct 2023 14:13:44. checking for duplicate user
+Time: 17 Oct 2023 14:13:44. no duplicate user, pressing on
+Time: 17 Oct 2023 14:13:44. creating rysnc id, it is tRBaZJSG
+Time: 17 Oct 2023 14:13:44. Creating Defuse encrypted key
+Time: 17 Oct 2023 14:13:46. inserting user data
+Time: 17 Oct 2023 14:13:46. finished inserting user data
+Time: 17 Oct 2023 14:13:46. making user home directory on fs
+Time: 17 Oct 2023 14:13:46. dir created ...
+Time: 17 Oct 2023 14:13:46. reading brainbox.ini for user dir to create user subdir
+Time: 17 Oct 2023 14:13:46. creating audio/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating voicenotes/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating voicenotes/copyToTheBox
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating voicenotes/transcripts/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating documents/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating documents/copyToTheBox/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating email_attachments/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating downloads/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating downloads/copyToTheBox/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating photos/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating photos/copyToTheBox/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating photos/thumbs/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating videos/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating videos/thumbs/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating videos/copyToTheBox/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. creating archive/
+Time: 17 Oct 2023 14:13:46. changing permissions to 0777
+Time: 17 Oct 2023 14:13:46. restarting rsync server
+Time: 17 Oct 2023 14:13:46. Tuesday, 17 October 2023 14:13 New user added by administrator, 
+	their name is Dummy User, 
+	temp password is password
+
+Time: 17 Oct 2023 15:55:52. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 17 Oct 2023 15:55:52. starting to add new user
+Time: 17 Oct 2023 15:55:52. checking if command comes from administrator
+Time: 17 Oct 2023 15:55:52. it does, pressing on
+Time: 17 Oct 2023 15:55:52. checking if data is valid
+Time: 17 Oct 2023 15:55:52. it is fine, pressing on
+Time: 17 Oct 2023 15:55:52. home directory will will be Peter_Pan
+Time: 17 Oct 2023 15:55:52. user directory filepath will be /srv/Peter_Pan
+Time: 17 Oct 2023 15:55:52. checking for duplicate user
+Time: 17 Oct 2023 15:55:52. no duplicate user, pressing on
+Time: 17 Oct 2023 15:55:52. creating rysnc id, it is aH4Cj10W
+Time: 17 Oct 2023 15:55:52. Creating Defuse encrypted key
+Time: 17 Oct 2023 15:55:54. inserting user data
+Time: 17 Oct 2023 15:55:54. finished inserting user data
+Time: 17 Oct 2023 15:55:54. making user home directory on fs
+Time: 17 Oct 2023 15:55:54. dir created ...
+Time: 17 Oct 2023 15:55:54. reading brainbox.ini for user dir to create user subdir
+Time: 17 Oct 2023 15:55:54. creating audio/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating voicenotes/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating voicenotes/copyToTheBox
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating voicenotes/transcripts/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating documents/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating documents/copyToTheBox/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating email_attachments/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating downloads/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating downloads/copyToTheBox/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating photos/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating photos/copyToTheBox/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating photos/thumbs/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating videos/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating videos/thumbs/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating videos/copyToTheBox/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. creating archive/
+Time: 17 Oct 2023 15:55:54. changing permissions to 0777
+Time: 17 Oct 2023 15:55:54. writing new user modules to /etc/rsyncd.conf
+Time: 17 Oct 2023 15:55:54. restarting rsync server
+Time: 17 Oct 2023 15:55:54. Tuesday, 17 October 2023 15:55 New user added by administrator, 
+	their name is Peter Pan, 
+	temp password is password
+
+Time: 17 Oct 2023 16:00:52. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 17 Oct 2023 16:00:52. starting to add new user
+Time: 17 Oct 2023 16:00:52. checking if command comes from administrator
+Time: 17 Oct 2023 16:00:52. it does, pressing on
+Time: 17 Oct 2023 16:00:52. checking if data is valid
+Time: 17 Oct 2023 16:00:52. it is fine, pressing on
+Time: 17 Oct 2023 16:00:52. home directory will will be Wendy_Darling
+Time: 17 Oct 2023 16:00:52. user directory filepath will be /srv/Wendy_Darling
+Time: 17 Oct 2023 16:00:52. checking for duplicate user
+Time: 17 Oct 2023 16:00:52. no duplicate user, pressing on
+Time: 17 Oct 2023 16:00:52. creating rysnc id, it is Pu0eeRhR
+Time: 17 Oct 2023 16:00:52. Creating Defuse encrypted key
+Time: 17 Oct 2023 16:00:53. inserting user data
+Time: 17 Oct 2023 16:00:53. finished inserting user data
+Time: 17 Oct 2023 16:00:53. making user home directory on fs
+Time: 17 Oct 2023 16:00:53. dir created ...
+Time: 17 Oct 2023 16:00:53. reading brainbox.ini for user dir to create user subdir
+Time: 17 Oct 2023 16:00:53. creating audio/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating voicenotes/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating voicenotes/copyToTheBox
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating voicenotes/transcripts/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating documents/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating documents/copyToTheBox/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating email_attachments/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating downloads/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating downloads/copyToTheBox/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating photos/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating photos/copyToTheBox/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating photos/thumbs/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating videos/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating videos/thumbs/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating videos/copyToTheBox/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. creating archive/
+Time: 17 Oct 2023 16:00:53. changing permissions to 0777
+Time: 17 Oct 2023 16:00:53. writing new user modules to /etc/rsyncd.conf
+Time: 17 Oct 2023 16:00:53. restarting rsync server
+Time: 17 Oct 2023 16:00:54. Tuesday, 17 October 2023 16:00 New user added by administrator, 
+	their name is Wendy Darling, 
+	temp password is password
+
+Time: 02 Jan 2025 19:14:54. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Jan 2025 19:14:54. starting to add new user
+Time: 02 Jan 2025 19:14:54. checking if command comes from administrator
+Time: 02 Jan 2025 19:14:54. it does, pressing on
+Time: 02 Jan 2025 19:14:54. checking if data is valid
+Time: 02 Jan 2025 19:14:54. it is fine, pressing on
+Time: 02 Jan 2025 19:14:54. home directory will will be Rupert_Bear
+Time: 02 Jan 2025 19:14:54. user directory filepath will be /srv/Rupert_Bear
+Time: 02 Jan 2025 19:14:54. checking for duplicate user
+Time: 02 Jan 2025 19:14:54. no duplicate user, pressing on
+Time: 02 Jan 2025 19:14:54. creating rysnc id, it is as6XQNJI
+Time: 02 Jan 2025 19:14:54. Creating Defuse encrypted key
+Time: 02 Jan 2025 19:14:54. 19:14:54 encrypting the defuse key with password supplied
+
+Time: 02 Jan 2025 19:14:57. inserting user data
+Time: 02 Jan 2025 19:14:57. finished inserting user data
+Time: 02 Jan 2025 19:14:57. making user home directory on fs
+Time: 02 Jan 2025 19:14:57. mkdir failed, bailing out
+Time: 02 Jan 2025 19:20:58. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Jan 2025 19:20:58. starting to add new user
+Time: 02 Jan 2025 19:20:58. checking if command comes from administrator
+Time: 02 Jan 2025 19:20:58. it does, pressing on
+Time: 02 Jan 2025 19:20:58. checking if data is valid
+Time: 02 Jan 2025 19:20:58. it is fine, pressing on
+Time: 02 Jan 2025 19:20:58. home directory will will be Rupert_Bear
+Time: 02 Jan 2025 19:20:58. user directory filepath will be /srv/Rupert_Bear
+Time: 02 Jan 2025 19:20:58. checking for duplicate user
+Time: 02 Jan 2025 19:20:58. no duplicate user, pressing on
+Time: 02 Jan 2025 19:20:58. creating rysnc id, it is FALERCMC
+Time: 02 Jan 2025 19:20:58. Creating Defuse encrypted key
+Time: 02 Jan 2025 19:20:58. 19:20:58 encrypting the defuse key with password supplied
+
+Time: 02 Jan 2025 19:21:01. inserting user data
+Time: 02 Jan 2025 19:21:01. finished inserting user data
+Time: 02 Jan 2025 19:21:01. making user home directory on fs
+Time: 02 Jan 2025 19:21:01. mkdir failed, bailing out
+Time: 02 Jan 2025 19:29:25. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Jan 2025 19:29:25. starting to add new user
+Time: 02 Jan 2025 19:29:25. checking if command comes from administrator
+Time: 02 Jan 2025 19:29:25. it does, pressing on
+Time: 02 Jan 2025 19:29:25. checking if data is valid
+Time: 02 Jan 2025 19:29:25. it is fine, pressing on
+Time: 02 Jan 2025 19:29:25. home directory will will be Rupert_Bear
+Time: 02 Jan 2025 19:29:25. user directory filepath will be /srv/Rupert_Bear
+Time: 02 Jan 2025 19:29:25. checking for duplicate user
+Time: 02 Jan 2025 19:29:25. no duplicate user, pressing on
+Time: 02 Jan 2025 19:29:25. creating rysnc id, it is h2WIyd4F
+Time: 02 Jan 2025 19:29:25. Creating Defuse encrypted key
+Time: 02 Jan 2025 19:29:25. 19:29:25 encrypting the defuse key with password supplied
+
+Time: 02 Jan 2025 19:29:28. inserting user data
+Time: 02 Jan 2025 19:29:28. finished inserting user data
+Time: 02 Jan 2025 19:29:28. making user home directory on fs... /srv/Rupert_Bear
+Time: 02 Jan 2025 19:29:28. mkdir failed, bailing out
+Time: 02 Jan 2025 19:32:25. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Jan 2025 19:32:25. starting to add new user
+Time: 02 Jan 2025 19:32:25. checking if command comes from administrator
+Time: 02 Jan 2025 19:32:25. it does, pressing on
+Time: 02 Jan 2025 19:32:25. checking if data is valid
+Time: 02 Jan 2025 19:32:25. it is fine, pressing on
+Time: 02 Jan 2025 19:32:25. home directory will will be Rupert_Bear
+Time: 02 Jan 2025 19:32:25. user directory filepath will be /srv/Rupert_Bear
+Time: 02 Jan 2025 19:32:25. checking for duplicate user
+Time: 02 Jan 2025 19:32:25. no duplicate user, pressing on
+Time: 02 Jan 2025 19:32:25. creating rysnc id, it is F8yy0jvZ
+Time: 02 Jan 2025 19:32:25. Creating Defuse encrypted key
+Time: 02 Jan 2025 19:32:25. 19:32:25 encrypting the defuse key with password supplied
+
+Time: 02 Jan 2025 19:32:28. inserting user data
+Time: 02 Jan 2025 19:32:28. finished inserting user data
+Time: 02 Jan 2025 19:32:28. making user home directory on fs... /srv/Rupert_Bear
+Time: 02 Jan 2025 19:32:28. dir created ...
+Time: 02 Jan 2025 19:32:28. reading brainbox.ini for user dir to create user subdir
+Time: 02 Jan 2025 19:32:28. creating audio/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating voicenotes/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating voicenotes/copyToTheBox
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating voicenotes/transcripts/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating documents/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating documents/copyToTheBox/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating email_attachments/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating downloads/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating downloads/copyToTheBox/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating photos/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating photos/copyToTheBox/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating photos/thumbs/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating videos/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating videos/thumbs/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating videos/copyToTheBox/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. creating archive/
+Time: 02 Jan 2025 19:32:28. changing permissions to 0777
+Time: 02 Jan 2025 19:32:28. writing new user modules to /etc/rsyncd.conf
+Time: 02 Jan 2025 19:32:28. adding this text to rsync conf file...
+Time: 02 Jan 2025 19:32:28. [F8yy0jvZ_documents]
+	path=userDir/documents/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[F8yy0jvZ_downloads]
+	path=userDir/downloads/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[F8yy0jvZ_photos]
+	path=userDir/photos/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[F8yy0jvZ_videos]
+	path=userDir/videos/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[F8yy0jvZ_voicenotes]
+	path=userDir/voicenotes/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[F8yy0jvZ_music]
+	path=/srv/music
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[F8yy0jvZ_movies]
+	path=/srv/movies
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[F8yy0jvZ_podcasts]
+    path=/srv/podcasts
+    list=false
+    read only=false
+    write only=true
+    timeout=300
+
+[F8yy0jvZ_books]
+    path=/srv/books
+    list=false
+    read only=false
+    write only=true
+    timeout=300
+
+[F8yy0jvZ_audiobooks]
+    path=/srv/audiobooks
+    list=false
+    read only=false
+    write only=true
+    timeout=300
+
+Time: 02 Jan 2025 19:32:28. restarting rsync server
+Time: 02 Jan 2025 19:32:28. New user added by administrator, 
+	their name is Rupert Bear, 
+	temp password is password
+Time: 02 Jan 2025 19:52:46. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Jan 2025 19:52:46. deleting a user
+Time: 02 Jan 2025 19:52:46. checking if request is by administrator
+Time: 02 Jan 2025 19:52:46. administrator check ok
+Time: 02 Jan 2025 19:52:46. getting user data before deleting row
+Time: 02 Jan 2025 19:52:46. deleting user data from users table
+Time: 02 Jan 2025 19:52:46. removing user modules from rsync conf file
+Time: 02 Jan 2025 19:52:46. removing user dirs and files in /srv/Rupert_Bear
+Time: 02 Jan 2025 19:52:46. committing database changes
+Time: 02 Jan 2025 19:52:46. restarting rsync after changes
+Time: 02 Jan 2025 19:52:46. user deleted.  IT WOULD BE A GOOD IDEA TO ALLOW REINSTATEMENT WITHIN 14 DAYS...
+Time: 02 Jan 2025 19:58:21. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Jan 2025 19:58:21. starting to add new user
+Time: 02 Jan 2025 19:58:21. checking if command comes from administrator
+Time: 02 Jan 2025 19:58:21. it does, pressing on
+Time: 02 Jan 2025 19:58:21. checking if data is valid
+Time: 02 Jan 2025 19:58:21. it is fine, pressing on
+Time: 02 Jan 2025 19:58:21. home directory will will be Pooh_Bear
+Time: 02 Jan 2025 19:58:21. user directory filepath will be /srv/Pooh_Bear
+Time: 02 Jan 2025 19:58:21. checking for duplicate user
+Time: 02 Jan 2025 19:58:21. no duplicate user, pressing on
+Time: 02 Jan 2025 19:58:21. creating rysnc id, it is zXZQvuye
+Time: 02 Jan 2025 19:58:21. Creating Defuse encrypted key
+Time: 02 Jan 2025 19:58:21. 19:58:21 encrypting the defuse key with password supplied
+
+Time: 02 Jan 2025 19:58:24. inserting user data
+Time: 02 Jan 2025 19:58:24. finished inserting user data
+Time: 02 Jan 2025 19:58:24. making user home directory on fs... /srv/Pooh_Bear
+Time: 02 Jan 2025 19:58:24. dir created ...
+Time: 02 Jan 2025 19:58:24. reading brainbox.ini for user dir to create user subdir
+Time: 02 Jan 2025 19:58:24. creating audio/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating voicenotes/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating voicenotes/copyToTheBox
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating voicenotes/transcripts/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating documents/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating documents/copyToTheBox/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating email_attachments/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating downloads/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating downloads/copyToTheBox/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating photos/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating photos/copyToTheBox/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating photos/thumbs/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating videos/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating videos/thumbs/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating videos/copyToTheBox/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. creating archive/
+Time: 02 Jan 2025 19:58:24. changing permissions to 0777
+Time: 02 Jan 2025 19:58:24. writing new user modules to /etc/rsyncd.conf
+Time: 02 Jan 2025 19:58:24. adding this text to rsync conf file...
+Time: 02 Jan 2025 19:58:24. [zXZQvuye_documents]
+	path=/srv/Pooh_Bear/documents/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[zXZQvuye_downloads]
+	path=/srv/Pooh_Bear/downloads/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[zXZQvuye_photos]
+	path=/srv/Pooh_Bear/photos/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[zXZQvuye_videos]
+	path=/srv/Pooh_Bear/videos/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[zXZQvuye_voicenotes]
+	path=/srv/Pooh_Bear/voicenotes/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[zXZQvuye_music]
+	path=/srv/music
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[zXZQvuye_movies]
+	path=/srv/movies
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[zXZQvuye_podcasts]
+    path=/srv/podcasts
+    list=false
+    read only=false
+    write only=true
+    timeout=300
+
+[zXZQvuye_books]
+    path=/srv/books
+    list=false
+    read only=false
+    write only=true
+    timeout=300
+
+[zXZQvuye_audiobooks]
+    path=/srv/audiobooks
+    list=false
+    read only=false
+    write only=true
+    timeout=300\n
+Time: 02 Jan 2025 19:58:24. restarting rsync server
+Time: 02 Jan 2025 19:58:24. New user added by administrator, 
+	their name is Pooh Bear, 
+	temp password is password
+Time: 02 Jan 2025 20:04:54. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Jan 2025 20:04:54. deleting a user
+Time: 02 Jan 2025 20:04:54. checking if request is by administrator
+Time: 02 Jan 2025 20:04:54. administrator check ok
+Time: 02 Jan 2025 20:04:54. getting user data before deleting row
+Time: 02 Jan 2025 20:04:54. deleting user data from users table
+Time: 02 Jan 2025 20:04:54. removing user modules from rsync conf file
+Time: 02 Jan 2025 20:04:54. removing user dirs and files in /srv/Pooh_Bear
+Time: 02 Jan 2025 20:04:54. committing database changes
+Time: 02 Jan 2025 20:04:54. restarting rsync after changes
+Time: 02 Jan 2025 20:04:54. user deleted.  IT WOULD BE A GOOD IDEA TO ALLOW REINSTATEMENT WITHIN 14 DAYS...
+Time: 02 Jan 2025 20:06:07. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Jan 2025 20:06:07. starting to add new user
+Time: 02 Jan 2025 20:06:07. checking if command comes from administrator
+Time: 02 Jan 2025 20:06:07. it does, pressing on
+Time: 02 Jan 2025 20:06:07. checking if data is valid
+Time: 02 Jan 2025 20:06:07. it is fine, pressing on
+Time: 02 Jan 2025 20:06:07. home directory will will be Captain_Pugwash
+Time: 02 Jan 2025 20:06:07. user directory filepath will be /srv/Captain_Pugwash
+Time: 02 Jan 2025 20:06:07. checking for duplicate user
+Time: 02 Jan 2025 20:06:07. no duplicate user, pressing on
+Time: 02 Jan 2025 20:06:07. creating rysnc id, it is NFy8lBkr
+Time: 02 Jan 2025 20:06:07. Creating Defuse encrypted key
+Time: 02 Jan 2025 20:06:07. 20:06:07 encrypting the defuse key with password supplied
+
+Time: 02 Jan 2025 20:06:10. inserting user data
+Time: 02 Jan 2025 20:06:10. finished inserting user data
+Time: 02 Jan 2025 20:06:10. making user home directory on fs... /srv/Captain_Pugwash
+Time: 02 Jan 2025 20:06:10. dir created ...
+Time: 02 Jan 2025 20:06:10. reading brainbox.ini for user dir to create user subdir
+Time: 02 Jan 2025 20:06:10. creating audio/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating voicenotes/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating voicenotes/copyToTheBox
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating voicenotes/transcripts/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating documents/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating documents/copyToTheBox/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating email_attachments/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating downloads/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating downloads/copyToTheBox/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating photos/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating photos/copyToTheBox/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating photos/thumbs/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating videos/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating videos/thumbs/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating videos/copyToTheBox/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. creating archive/
+Time: 02 Jan 2025 20:06:10. changing permissions to 0777
+Time: 02 Jan 2025 20:06:10. writing new user modules to /etc/rsyncd.conf
+Time: 02 Jan 2025 20:06:10. adding this text to rsync conf file...
+Time: 02 Jan 2025 20:06:10. [NFy8lBkr_documents]
+	path=/srv/Captain_Pugwash/documents/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[NFy8lBkr_downloads]
+	path=/srv/Captain_Pugwash/downloads/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[NFy8lBkr_photos]
+	path=/srv/Captain_Pugwash/photos/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[NFy8lBkr_videos]
+	path=/srv/Captain_Pugwash/videos/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[NFy8lBkr_voicenotes]
+	path=/srv/Captain_Pugwash/voicenotes/copyToTheBox
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[NFy8lBkr_music]
+	path=/srv/music
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[NFy8lBkr_movies]
+	path=/srv/movies
+	list=false
+	read only=false
+	write only=true
+	timeout=300
+
+[NFy8lBkr_podcasts]
+    path=/srv/podcasts
+    list=false
+    read only=false
+    write only=true
+    timeout=300
+
+[NFy8lBkr_books]
+    path=/srv/books
+    list=false
+    read only=false
+    write only=true
+    timeout=300
+
+[NFy8lBkr_audiobooks]
+    path=/srv/audiobooks
+    list=false
+    read only=false
+    write only=true
+    timeout=300
+
+
+Time: 02 Jan 2025 20:06:10. restarting rsync server
+Time: 02 Jan 2025 20:06:10. New user added by administrator, 
+	their name is Captain Pugwash, 
+	temp password is password
+Time: 04 Apr 2025 09:50:33. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 Apr 2025 09:50:33. deleting a user
+Time: 04 Apr 2025 09:50:33. checking if request is by administrator
+Time: 04 Apr 2025 09:50:33. administrator check ok
+Time: 04 Apr 2025 09:50:33. getting user data before deleting row
+Time: 04 Apr 2025 09:50:33. deleting user data from users table
+Time: 04 Apr 2025 09:50:33. removing user modules from rsync conf file
+Time: 04 Apr 2025 09:50:33. removing user dirs and files in /srv/Captain_Pugwash
+Time: 04 Apr 2025 09:50:33. committing database changes
+Time: 04 Apr 2025 09:50:33. restarting rsync after changes
+Time: 04 Apr 2025 09:50:34. user deleted.  IT WOULD BE A GOOD IDEA TO ALLOW REINSTATEMENT WITHIN 14 DAYS...
+Time: 04 Apr 2025 09:50:43. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 Apr 2025 09:50:43. deleting a user
+Time: 04 Apr 2025 09:50:43. checking if request is by administrator
+Time: 04 Apr 2025 09:50:43. administrator check ok
+Time: 04 Apr 2025 09:50:43. getting user data before deleting row
+Time: 04 Apr 2025 09:50:43. deleting user data from users table
+Time: 04 Apr 2025 09:50:43. removing user modules from rsync conf file
+Time: 04 Apr 2025 09:50:43. removing user dirs and files in /srv/Peter_Pan
+Time: 04 Apr 2025 09:50:43. committing database changes
+Time: 04 Apr 2025 09:50:43. restarting rsync after changes
+Time: 04 Apr 2025 09:50:43. user deleted.  IT WOULD BE A GOOD IDEA TO ALLOW REINSTATEMENT WITHIN 14 DAYS...
+Time: 04 Apr 2025 09:50:50. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 Apr 2025 09:50:50. deleting a user
+Time: 04 Apr 2025 09:50:50. checking if request is by administrator
+Time: 04 Apr 2025 09:50:50. administrator check ok
+Time: 04 Apr 2025 09:50:50. getting user data before deleting row
+Time: 04 Apr 2025 09:50:50. deleting user data from users table
+Time: 04 Apr 2025 09:50:50. removing user modules from rsync conf file
+Time: 04 Apr 2025 09:50:50. removing user dirs and files in /srv/Wendy_Darling
+Time: 04 Apr 2025 09:50:50. committing database changes
+Time: 04 Apr 2025 09:50:50. restarting rsync after changes
+Time: 04 Apr 2025 09:50:50. user deleted.  IT WOULD BE A GOOD IDEA TO ALLOW REINSTATEMENT WITHIN 14 DAYS...

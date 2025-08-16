@@ -1,0 +1,17 @@
+/*
+	spatial navigation styling
+	for TV
+	apply to everything greater than n = 1700 or sim
+*/
+
+/*
+@media ( min-width: --TVscreenSize ) {
+
+	.selectedForNav {
+		border: 4px solid var(--colour3 )!important;
+	}
+}
+*/
+.selectedForNav {
+	border: 4px solid var(--colour3 )!important;
+}

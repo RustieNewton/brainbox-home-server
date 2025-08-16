@@ -1,0 +1,4 @@
+# Allow www-data to manage only approved services
+# nb do NOT allow stop, otherwise the user is shut out from the web interface, leaving only SSH or physical button intervention
+# start is therefore obviated
+www-data ALL=(ALL) NOPASSWD: /bin/systemctl restart apache2.service

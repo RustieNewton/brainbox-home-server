@@ -1,0 +1,47 @@
+/* #######            User groups UI  ######################*/
+/* a drag and drop UI to manage who is in what group */
+
+.userIcon {
+  position: absolute; /* req for movement */
+  width: 80px;
+  height: 80px;
+  background: #4a90e2;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+  font-size: 11px; /* Adjust to fit names */
+  line-height: 1.2;
+  padding: 5px; /* Gives breathing room for text */
+  cursor: grab;
+  user-select: none;
+  white-space: normal;
+  word-break: break-word;
+  text-wrap: balance;
+}
+
+@media (max-width: 500px) {
+  .userIcon {
+    width: 60px;
+    height: 60px;
+    font-size: 10px;
+  }
+}
+
+.userIcon.dragging {
+  opacity: 0.75;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+#dropzoneOUT, #dropzoneIN {
+  position: relative; /* So .userIcon positioning is relative to this */
+  border: 5px dashed #ccc;
+  width: 100%;
+  min-height: 300px;
+  /*overflow: hidden;  or scroll, depending on what you want */
+}

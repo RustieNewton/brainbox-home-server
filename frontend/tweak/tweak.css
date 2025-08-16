@@ -1,0 +1,21 @@
+/*
+css for tweaking the box pages 
+dns
+domains
+hdd
+ip
+logs
+nmap
+restart
+subdomains
+display apps
+*/
+.item {
+    min-width: 370px;
+    max-width: 500px;
+}
+.serviceItem {
+    border: 2px solid var(--colour4);
+    padding: 5px;
+    margin-bottom: 10px;
+}

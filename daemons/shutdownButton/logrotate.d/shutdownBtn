@@ -1,0 +1,10 @@
+/usr/local/bin/brainbox/shutdownButton/shutdownBtn.log {
+    su root root
+    monthly
+    rotate 7
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+}

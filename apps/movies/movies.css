@@ -1,0 +1,227 @@
+/*
+  movies.css
+*/
+video {
+    margin: 10px auto 10px auto; /* top right bottom left ie clockwise from the top*/
+    width: 100%;
+    object-fit: inherit; /* should help poster fit the frame */
+}
+iframe {
+    margin: 10px auto 10px auto; /* top right bottom left ie clockwise from the top*/
+    width: 100%;
+    object-fit: inherit;
+}
+#video-container {
+    margin: 0px auto;
+    width: 80%;
+}
+#controls-container {
+    width: 100%;
+    background: slategrey;
+    padding: 15px;
+}
+#options-container {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 500px;
+    width: 100%;
+}
+#seekslider {
+    /* see range css at the bottom of this style sheet */
+
+}
+/* elapsed time indicator */
+#curr-time-text {
+    font-size: large;
+    color: lightgrey;
+}
+/* total video time indicator */
+#dur-time-text {
+    font-size: large;
+    color: lightgrey;
+}
+#show-movie-options {
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+#get-data-container {
+    border: 1px solid var(--colour2);
+}
+/* text inputs */
+#input-year, #movie-title {
+    width: 100%;
+    max-width: 500px;
+    height: 50px;
+    font-size: large;
+}
+
+/* button to fetch movie data */
+#get-movie-data {
+    width: 100%;
+    max-width: 500px;
+}
+/* button to show movie data */
+#show-movie-data {
+    display: inline-block;
+}
+/* button to capture image from video element */
+#capture-thumb {
+    width: 100%;
+    max-width: 500px;
+}
+#capture-video {
+    width: 100%;
+    max-width: 500px;
+}
+/* button to change movie title */
+#change-title {
+    width: 100%;
+    max-width: 500px;
+}
+#bin-movie {
+    width: 100%;
+    max-width: 500px;
+}
+#delete-movie {
+    width: 100%;
+    max-width: 500px;
+}
+/* browsing forward and backward buttons */
+#backward, #forward {
+    padding: 2%;
+    font-size: 4vw;
+    background: var(--colour4);
+    color: var(--colour5);
+    border-radius: 10%; 
+
+}
+
+/* the movie title alongside the image */
+.movie-title-text {
+    font-size: x-large;
+    margin-top: 20px;
+}
+/* the movie poster / image  */
+.movie-poster {
+  width: clamp(80px, 15vw, 180px); /* scales from 80px up to 180px depending on viewport */
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+/*  TV SCREEN NAV my pc screen is 1440px wide*/
+@media (min-width: 1450px) {
+    .movie-title-text {
+        margin-top: 5px;
+        height: 240px;
+    }
+    .movie-poster {
+        height: 300px;
+        width: auto;
+        object-fit: cover;
+        max-width: 100%; /* Prevents image from overflowing */
+        border-radius: 8px; /* Optional: style polish */
+    }
+}
+
+
+/********** Range Input Styles **********
+/***** https://www.smashingmagazine.com/2021/12/create-custom-range-input-consistent-browsers/ 
+/*Range Reset*/
+input[type="range"] {
+   -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+    width: 15rem;
+}
+
+/* Removes default focus */
+input[type="range"]:focus {
+  outline: none;
+}
+
+/***** Chrome, Safari, Opera and Edge Chromium styles *****/
+/* slider track */
+input[type="range"]::-webkit-slider-runnable-track {
+   background-color: #053a5f;
+   border-radius: 0.5rem;
+   height: 0.5rem;  
+}
+
+/* slider thumb */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; /* Override default look */
+   appearance: none;
+   margin-top: -12px; /* Centers thumb on the track */
+
+   /*custom styles*/
+   background-color: #5cd5eb;
+   height: 2rem;
+   width: 1rem;
+}
+
+input[type="range"]:focus::-webkit-slider-thumb {   
+  border: 1px solid #053a5f;
+  outline: 3px solid #053a5f;
+  outline-offset: 0.125rem; 
+}
+
+/******** Firefox styles ********/
+/* slider track */
+input[type="range"]::-moz-range-track {
+   background-color: #053a5f;
+   border-radius: 0.5rem;
+   height: 0.5rem;
+}
+
+/* slider thumb */
+input[type="range"]::-moz-range-thumb {
+   border: none; /*Removes extra border that FF applies*/
+   border-radius: 0; /*Removes default border-radius that FF applies*/
+
+   /*custom styles*/
+   background-color: #5cd5eb;
+   height: 2rem;
+   width: 1rem;
+}
+
+input[type="range"]:focus::-moz-range-thumb {
+  border: 1px solid #053a5f;
+  outline: 3px solid #053a5f;
+  outline-offset: 0.125rem; 
+}
+/* search */
+/* Container for positioning */
+.search-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+/* Search input styling  - def in hs.css */
+/*#search-input {
+    margin-top: 5px;
+    height: 40px;
+    width: 100%;
+    padding-right: 30px; 
+    border-style: solid;
+    border-left: 4px solid var(--colour2);
+    box-sizing: border-box;
+}*/
+
+/* Clear button (×) */
+#clear-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    color: lightgray;
+    display: none; /* Initially hidden */
+}
+
+/* Show button on hover */
+#clear-btn:hover {
+    color: gray;
+}

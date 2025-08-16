@@ -1,0 +1,20 @@
+[Unit]
+Description=Shutdown Button Watcher Service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/env python3 /usr/local/bin/brainbox/shutdownButton/shutdown_button.py
+WorkingDirectory=/usr/local/bin/brainbox/shutdownButton
+User=root
+Group=root
+Restart=on-failure
+RestartSec=5
+StartLimitInterval=60
+StartLimitBurst=3
+StandardOutput=append:/usr/local/bin/brainbox/shutdownButton/shutdownBtn.log
+StandardError=append:/usr/local/bin/brainbox/shutdownButton/shutdownBtn.log
+
+[Install]
+WantedBy=multi-user.target
+

@@ -1,0 +1,1720 @@
+Time: 04 Jan 2025 18:58:27. Defuse\Crypto\Exception\WrongKeyOrModifiedCiphertextException: Integrity check failed. in phar:///var/www/brainbox/lib/php/defuse/defuse-crypto.phar/src/Crypto.php:304
+Stack trace:
+#0 phar:///var/www/brainbox/lib/php/defuse/defuse-crypto.phar/src/Crypto.php(87): Defuse\Crypto\Crypto::decryptInternal()
+#1 /var/www/brainbox/auth/ep.php(211): Defuse\Crypto\Crypto::decryptWithPassword()
+#2 {main}
+Time: 04 Jan 2025 18:59:30. recovered password for user - rustie
+Time: 04 Jan 2025 19:00:47. Defuse\Crypto\Exception\WrongKeyOrModifiedCiphertextException: Integrity check failed. in phar:///var/www/brainbox/lib/php/defuse/defuse-crypto.phar/src/Crypto.php:304
+Stack trace:
+#0 phar:///var/www/brainbox/lib/php/defuse/defuse-crypto.phar/src/Crypto.php(87): Defuse\Crypto\Crypto::decryptInternal()
+#1 /var/www/brainbox/auth/ep.php(211): Defuse\Crypto\Crypto::decryptWithPassword()
+#2 {main}
+Time: 04 Jan 2025 19:00:58. recovered password for user - rustie
+Time: 04 Jan 2025 19:02:12. recovered password for user - rustie
+Time: 04 Jan 2025 19:04:50. recovered password for user - rustie
+Time: 04 Jan 2025 21:48:21. finished overwiting user password with a secret answer
+Time: 04 Jan 2025 21:49:25. recovered password for user - rustie
+Time: 04 Jan 2025 22:29:06. recovered password for user - Rustie
+Time: 05 Jan 2025 09:12:22. recovered password for user - Rustie
+Time: 05 Jan 2025 15:23:27. recovered password for user - rustie
+Time: 05 Jan 2025 17:00:34. recovered password for user - rustie
+Time: 05 Jan 2025 17:55:56. recovered password for user - rustie
+Time: 05 Jan 2025 17:59:06. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 05 Jan 2025 17:59:06. user signing in
+Time: 05 Jan 2025 17:59:09. Sign-in success. 
+					User:administrator @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 05 Jan 2025 18:39:40. finished creating user password with a secret answer
+Time: 05 Jan 2025 18:51:42. recovered password for user - administrator
+Time: 05 Jan 2025 20:12:09. recovered password for user - Rustie
+Time: 06 Jan 2025 10:12:37. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 06 Jan 2025 10:12:37. user signing in
+Time: 06 Jan 2025 10:12:41. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.32.10, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+Time: 06 Jan 2025 10:23:13. Defuse\Crypto\Exception\WrongKeyOrModifiedCiphertextException: Integrity check failed. in phar:///var/www/brainbox/lib/php/defuse/defuse-crypto.phar/src/Crypto.php:304
+Stack trace:
+#0 phar:///var/www/brainbox/lib/php/defuse/defuse-crypto.phar/src/Crypto.php(87): Defuse\Crypto\Crypto::decryptInternal()
+#1 /var/www/brainbox/auth/ep.php(351): Defuse\Crypto\Crypto::decryptWithPassword()
+#2 {main}
+Time: 06 Jan 2025 14:30:41. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 06 Jan 2025 14:30:41. user signing in
+Time: 06 Jan 2025 14:30:45. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Safari/537.36
+Time: 06 Jan 2025 16:44:05. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 06 Jan 2025 16:44:05. user signing in
+Time: 06 Jan 2025 16:44:08. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 07 Jan 2025 11:46:36. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 Jan 2025 11:46:36. user signing in
+Time: 07 Jan 2025 11:46:39. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.32.0, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 07 Jan 2025 14:21:36. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 Jan 2025 14:21:36. user signing in
+Time: 07 Jan 2025 14:21:40. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 07 Jan 2025 18:47:01. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 Jan 2025 18:47:01. user signing in
+Time: 07 Jan 2025 18:47:04. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 07 Jan 2025 23:41:10. recovered password for user - Rustie
+Time: 08 Jan 2025 21:52:32. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 08 Jan 2025 21:52:32. user signing in
+Time: 08 Jan 2025 21:52:35. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 09 Jan 2025 11:02:00. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 09 Jan 2025 11:02:00. user signing in
+Time: 09 Jan 2025 11:02:03. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.32.9, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 09 Jan 2025 17:35:41. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 09 Jan 2025 17:35:41. user signing in
+Time: 09 Jan 2025 17:35:44. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 10 Jan 2025 11:02:31. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 10 Jan 2025 11:02:31. user signing in
+Time: 10 Jan 2025 11:02:35. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.32.9, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 10 Jan 2025 14:03:07. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 10 Jan 2025 14:03:07. user signing in
+Time: 10 Jan 2025 14:03:10. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Safari/537.36
+Time: 11 Jan 2025 15:29:36. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Jan 2025 15:29:36. user signing in
+Time: 11 Jan 2025 15:29:40. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/passwords/passwordsApp.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/27.0 Chrome/125.0.0.0 Safari/537.36
+Time: 11 Jan 2025 16:19:13. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Jan 2025 16:19:13. user signing in
+Time: 11 Jan 2025 16:19:16. Sign-in success. 
+					User:rustie @ brainbox, 
+					from remote IP: 192.168.0.8, 
+					referrer url: https://brainbox/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 12 Jan 2025 14:55:31. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 12 Jan 2025 14:55:31. user signing in
+Time: 12 Jan 2025 14:55:34. Sign-in success. 
+					User:rustie @ brainbox, 
+					from remote IP: 192.168.0.8, 
+					referrer url: https://brainbox/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 13 Jan 2025 10:26:53. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 13 Jan 2025 10:26:53. user signing in
+Time: 13 Jan 2025 10:26:57. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.32.21, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 13 Jan 2025 15:40:53. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 13 Jan 2025 15:40:53. user signing in
+Time: 13 Jan 2025 15:40:56. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 13 Jan 2025 22:40:39. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 13 Jan 2025 22:40:39. user signing in
+Time: 13 Jan 2025 22:40:42. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/lists/listsApp.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 16 Jan 2025 06:09:13. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 16 Jan 2025 06:09:13. user signing in
+Time: 16 Jan 2025 06:09:16. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 125.254.55.201, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 13; SM-A032F Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/131.0.6778.200 Mobile Safari/537.36
+Time: 17 Jan 2025 04:13:04. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 17 Jan 2025 04:13:04. user signing in
+Time: 17 Jan 2025 04:13:07. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 180.180.175.88, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 13; SM-A032F Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/131.0.6778.260 Mobile Safari/537.36
+Time: 18 Jan 2025 06:15:04. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 18 Jan 2025 06:15:04. user signing in
+Time: 18 Jan 2025 06:15:07. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 118.173.116.166, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 13; SM-A032F Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/131.0.6778.260 Mobile Safari/537.36
+Time: 29 Jan 2025 13:41:28. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 29 Jan 2025 13:41:28. user signing in
+Time: 29 Jan 2025 13:41:31. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+Time: 30 Jan 2025 16:59:15. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 30 Jan 2025 16:59:15. user signing in
+Time: 30 Jan 2025 16:59:19. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 30 Jan 2025 16:59:48. recovered password for user - rustie
+Time: 31 Jan 2025 13:58:15. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 31 Jan 2025 13:58:15. user signing in
+Time: 31 Jan 2025 13:58:19. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/notes/notesApp.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 31 Jan 2025 16:39:05. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 31 Jan 2025 16:39:05. user signing in
+Time: 31 Jan 2025 16:39:08. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 31 Jan 2025 16:46:13. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 31 Jan 2025 16:46:13. user signing in
+Time: 31 Jan 2025 16:46:16. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 01 Feb 2025 15:28:31. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 01 Feb 2025 15:28:31. user signing in
+Time: 01 Feb 2025 15:28:34. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 13; SAMSUNG SM-A032F Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 SamsungBrowser/7.4 Chrome/132.0.6834.122 Mobile Safari/537.36
+Time: 01 Feb 2025 20:08:23. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 01 Feb 2025 20:08:23. user signing in
+Time: 01 Feb 2025 20:08:31. Sign-in fail:  Attempts: 1; RETRY SUGGESTED. 
+				Username: Rustie, 
+				from remote IP: 192.168.0.1, 
+				referrer url: https://newton.house/auth/signIn.php
+				with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 EdgA/132.0.0.0
+Time: 01 Feb 2025 20:09:02. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 01 Feb 2025 20:09:02. user signing in
+Time: 01 Feb 2025 20:09:05. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 EdgA/132.0.0.0
+Time: 02 Feb 2025 09:54:50. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Feb 2025 09:54:50. user signing in
+Time: 02 Feb 2025 09:54:53. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/apps/bookmarks/bookmarksApp.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Mobile Safari/537.36 EdgA/132.0.0.0
+Time: 04 Feb 2025 09:33:02. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 Feb 2025 09:33:02. user signing in
+Time: 04 Feb 2025 09:33:05. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.101, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 04 Feb 2025 11:56:08. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 Feb 2025 11:56:08. user signing in
+Time: 04 Feb 2025 11:56:11. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.101, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 04 Feb 2025 15:36:57. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 Feb 2025 15:36:57. user signing in
+Time: 04 Feb 2025 15:37:00. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 04 Feb 2025 18:33:16. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 Feb 2025 18:33:16. user signing in
+Time: 04 Feb 2025 18:33:19. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: http://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 05 Feb 2025 14:33:39. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 05 Feb 2025 14:33:39. user signing in
+Time: 05 Feb 2025 14:33:42. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 07 Feb 2025 07:45:21. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 Feb 2025 07:45:21. user signing in
+Time: 07 Feb 2025 07:45:24. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 07 Feb 2025 10:11:54. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 Feb 2025 10:11:54. user signing in
+Time: 07 Feb 2025 10:11:57. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.144.221.6, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 07 Feb 2025 14:22:06. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 Feb 2025 14:22:06. user signing in
+Time: 07 Feb 2025 14:22:09. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 10 Feb 2025 10:01:25. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 10 Feb 2025 10:01:25. user signing in
+Time: 10 Feb 2025 10:01:28. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.32.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 10 Feb 2025 15:13:34. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 10 Feb 2025 15:13:34. user signing in
+Time: 10 Feb 2025 15:13:37. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 11 Feb 2025 14:33:23. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Feb 2025 14:33:23. user signing in
+Time: 11 Feb 2025 14:33:26. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 13 Feb 2025 09:49:53. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 13 Feb 2025 09:49:53. user signing in
+Time: 13 Feb 2025 09:49:56. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.32.12, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+Time: 14 Feb 2025 09:53:35. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 14 Feb 2025 09:53:35. user signing in
+Time: 14 Feb 2025 09:53:38. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.144.219.30, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 14 Feb 2025 16:49:29. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 14 Feb 2025 16:49:29. user signing in
+Time: 14 Feb 2025 16:49:32. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 15 Feb 2025 18:26:39. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 15 Feb 2025 18:26:39. user signing in
+Time: 15 Feb 2025 18:26:42. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 18 Feb 2025 15:20:06. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 18 Feb 2025 15:20:06. user signing in
+Time: 18 Feb 2025 15:20:09. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/people/peopleApp.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 19 Feb 2025 20:59:17. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 19 Feb 2025 20:59:17. user signing in
+Time: 19 Feb 2025 20:59:21. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 21 Feb 2025 09:22:59. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 21 Feb 2025 09:22:59. user signing in
+Time: 21 Feb 2025 09:23:03. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 21 Feb 2025 12:30:45. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 21 Feb 2025 12:30:45. user signing in
+Time: 21 Feb 2025 12:30:49. Sign-in success. 
+					User:administrator @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 21 Feb 2025 12:34:27. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 21 Feb 2025 12:34:27. user signing in
+Time: 21 Feb 2025 12:34:30. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 21 Feb 2025 12:42:12. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 21 Feb 2025 12:42:12. user signing in
+Time: 21 Feb 2025 12:42:16. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 21 Feb 2025 15:22:06. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 21 Feb 2025 15:22:06. user signing in
+Time: 21 Feb 2025 15:22:10. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 22 Feb 2025 21:09:56. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 22 Feb 2025 21:09:56. user signing in
+Time: 22 Feb 2025 21:10:00. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 23 Feb 2025 10:02:21. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 23 Feb 2025 10:02:21. user signing in
+Time: 23 Feb 2025 10:02:25. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/apps/passwords/passwordsApp.php with Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:82.0) Gecko/20100101 Firefox/82.0
+Time: 24 Feb 2025 13:39:34. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 24 Feb 2025 13:39:34. user signing in
+Time: 24 Feb 2025 13:39:38. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 24 Feb 2025 22:48:27. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 24 Feb 2025 22:48:27. user signing in
+Time: 24 Feb 2025 22:48:31. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 25 Feb 2025 09:58:07. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 25 Feb 2025 09:58:07. user signing in
+Time: 25 Feb 2025 09:58:11. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.162.146, 
+					referrer url: https://newton.house/apps/groceries/groceriesApp.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 26 Feb 2025 09:08:07. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 09:08:07. user signing in
+Time: 26 Feb 2025 09:08:11. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 26 Feb 2025 09:50:01. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 09:50:01. user signing in
+Time: 26 Feb 2025 09:50:04. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 109.224.131.101, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 EdgA/133.0.0.0
+Time: 26 Feb 2025 13:58:16. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 13:58:16. user signing in
+Time: 26 Feb 2025 13:58:19. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 26 Feb 2025 13:59:54. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 13:59:54. user signing in
+Time: 26 Feb 2025 13:59:58. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php? with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 26 Feb 2025 14:00:13. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 14:00:13. user signing in
+Time: 26 Feb 2025 14:00:16. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php? with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 26 Feb 2025 14:02:20. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 14:02:20. user signing in
+Time: 26 Feb 2025 14:02:24. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 26 Feb 2025 14:37:38. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 14:37:38. user signing in
+Time: 26 Feb 2025 14:37:42. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 26 Feb 2025 14:50:45. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 14:50:45. user signing in
+Time: 26 Feb 2025 14:50:48. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 26 Feb 2025 23:45:56. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 23:45:56. user signing in
+Time: 26 Feb 2025 23:45:59. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 26 Feb 2025 23:47:41. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 23:47:41. user signing in
+Time: 26 Feb 2025 23:47:45. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 EdgA/133.0.0.0
+Time: 26 Feb 2025 23:48:45. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 23:48:45. user signing in
+Time: 26 Feb 2025 23:48:47. Sign-in fail:  Attempts: 1; RETRY SUGGESTED. 
+				Username: Rustie, 
+				from remote IP: 192.168.0.1, 
+				referrer url: https://newton.house/auth/signIn.php?
+				with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 EdgA/133.0.0.0
+Time: 26 Feb 2025 23:49:20. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 23:49:20. user signing in
+Time: 26 Feb 2025 23:49:24. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 EdgA/133.0.0.0
+Time: 26 Feb 2025 23:50:11. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Feb 2025 23:50:11. user signing in
+Time: 26 Feb 2025 23:50:15. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/26.0 Chrome/122.0.0.0 Safari/537.36
+Time: 27 Feb 2025 07:46:12. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Feb 2025 07:46:12. user signing in
+Time: 27 Feb 2025 07:46:15. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php? with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 EdgA/133.0.0.0
+Time: 27 Feb 2025 12:23:11. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Feb 2025 12:23:11. user signing in
+Time: 27 Feb 2025 12:23:15. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 27 Feb 2025 12:58:05. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Feb 2025 12:58:05. user signing in
+Time: 27 Feb 2025 12:58:07. Sign-in fail:  Attempts: 1; RETRY SUGGESTED. 
+				Username: rustie, 
+				from remote IP: 192.168.0.1, 
+				referrer url: https://newton.house/auth/signIn.php
+				with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 27 Feb 2025 13:02:01. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Feb 2025 13:02:01. user signing in
+Time: 27 Feb 2025 13:02:03. Sign-in fail:  Attempts: 2; RETRY SUGGESTED. 
+				Username: rustie, 
+				from remote IP: 192.168.0.1, 
+				referrer url: https://newton.house/auth/signIn.php?
+				with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 27 Feb 2025 13:03:20. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Feb 2025 13:03:20. user signing in
+Time: 27 Feb 2025 13:03:22. Sign-in fail:  Attempts: 3; RETRY SUGGESTED. 
+				Username: rustie, 
+				from remote IP: 192.168.0.1, 
+				referrer url: https://newton.house/auth/signIn.php?
+				with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 27 Feb 2025 13:14:29. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Feb 2025 13:14:29. user signing in
+Time: 27 Feb 2025 13:14:32. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 27 Feb 2025 13:23:38. Rustie signed out.
+Time: 27 Feb 2025 13:24:09. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Feb 2025 13:24:09. user signing in
+Time: 27 Feb 2025 13:24:13. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 27 Feb 2025 14:19:41. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Feb 2025 14:19:41. user signing in
+Time: 27 Feb 2025 14:19:42. Sign-in fail:  Attempts: 1; RETRY SUGGESTED. 
+				Username: rustie, 
+				from remote IP: 192.168.0.1, 
+				referrer url: https://newton.house/auth/signIn.php
+				with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 27 Feb 2025 14:20:30. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Feb 2025 14:20:30. user signing in
+Time: 27 Feb 2025 14:20:34. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 27 Feb 2025 22:32:23. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Feb 2025 22:32:23. user signing in
+Time: 27 Feb 2025 22:32:26. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 EdgA/133.0.0.0
+Time: 28 Feb 2025 09:38:58. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 28 Feb 2025 09:38:58. user signing in
+Time: 28 Feb 2025 09:39:02. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.144.219.133, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 28 Feb 2025 09:55:52. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 28 Feb 2025 09:55:52. user signing in
+Time: 28 Feb 2025 09:55:56. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.144.222.181, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 28 Feb 2025 10:01:50. Rustie signed out.
+Time: 28 Feb 2025 15:50:24. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 28 Feb 2025 15:50:24. user signing in
+Time: 28 Feb 2025 15:50:28. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 28 Feb 2025 15:59:57. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 28 Feb 2025 15:59:57. user signing in
+Time: 28 Feb 2025 16:00:00. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 28 Feb 2025 18:25:31. Rustie signed out.
+Time: 02 Mar 2025 10:47:30. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Mar 2025 10:47:30. user signing in
+Time: 02 Mar 2025 10:47:34. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 02 Mar 2025 12:37:00. Rustie signed out.
+Time: 02 Mar 2025 15:02:32. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Mar 2025 15:02:32. user signing in
+Time: 02 Mar 2025 15:02:36. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 02 Mar 2025 15:43:25. Rustie signed out.
+Time: 02 Mar 2025 22:30:44. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Mar 2025 22:30:44. user signing in
+Time: 02 Mar 2025 22:30:48. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36 EdgA/133.0.0.0
+Time: 03 Mar 2025 10:09:05. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 03 Mar 2025 10:09:05. user signing in
+Time: 03 Mar 2025 10:09:09. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.157.248, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 03 Mar 2025 17:18:43. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 03 Mar 2025 17:18:43. user signing in
+Time: 03 Mar 2025 17:18:46. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 04 Mar 2025 09:55:47. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 Mar 2025 09:55:47. user signing in
+Time: 04 Mar 2025 09:55:50. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.176.45, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 05 Mar 2025 16:25:59. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 05 Mar 2025 16:25:59. user signing in
+Time: 05 Mar 2025 16:26:03. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/passwords/passwordsApp.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 EdgA/133.0.0.0
+Time: 05 Mar 2025 16:44:32. Rustie signed out.
+Time: 05 Mar 2025 16:47:02. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 05 Mar 2025 16:47:02. user signing in
+Time: 05 Mar 2025 16:47:06. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 06 Mar 2025 14:51:59. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 06 Mar 2025 14:51:59. user signing in
+Time: 06 Mar 2025 14:52:03. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/squeezebox/playlists.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 07 Mar 2025 11:31:07. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 Mar 2025 11:31:07. user signing in
+Time: 07 Mar 2025 11:31:10. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/apps/people/peopleApp.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 07 Mar 2025 13:30:18. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 Mar 2025 13:30:18. user signing in
+Time: 07 Mar 2025 13:30:21. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 EdgA/133.0.0.0
+Time: 07 Mar 2025 13:43:45. Rustie signed out.
+Time: 10 Mar 2025 09:54:00. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 10 Mar 2025 09:54:00. user signing in
+Time: 10 Mar 2025 09:54:03. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.177.127, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 10 Mar 2025 14:02:33. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 10 Mar 2025 14:02:33. user signing in
+Time: 10 Mar 2025 14:02:37. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 10 Mar 2025 17:10:27. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 10 Mar 2025 17:10:27. user signing in
+Time: 10 Mar 2025 17:10:30. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 11 Mar 2025 10:35:31. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 10:35:31. user signing in
+Time: 11 Mar 2025 10:35:34. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 11 Mar 2025 11:22:12. Rustie signed out.
+Time: 11 Mar 2025 12:53:08. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 12:53:08. user signing in
+Time: 11 Mar 2025 12:53:11. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Mobile Safari/537.36 EdgA/133.0.0.0
+Time: 11 Mar 2025 12:56:44. Rustie signed out.
+Time: 11 Mar 2025 13:34:57. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 13:34:57. user signing in
+Time: 11 Mar 2025 13:35:01. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 11 Mar 2025 14:51:40. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 14:51:40. user signing in
+Time: 11 Mar 2025 14:51:44. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 11 Mar 2025 15:08:28. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 15:08:28. user signing in
+Time: 11 Mar 2025 15:11:40. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 15:11:40. user signing in
+Time: 11 Mar 2025 15:11:43. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 11 Mar 2025 15:17:13. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 15:17:13. user signing in
+Time: 11 Mar 2025 15:17:17. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 11 Mar 2025 15:29:55. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 15:29:55. user signing in
+Time: 11 Mar 2025 15:29:59. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 11 Mar 2025 15:32:01. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 15:32:01. user signing in
+Time: 11 Mar 2025 15:32:05. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 11 Mar 2025 15:42:29. Rustie signed out.
+Time: 11 Mar 2025 15:43:23. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 15:43:23. user signing in
+Time: 11 Mar 2025 15:43:26. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 11 Mar 2025 15:44:13. Rustie signed out.
+Time: 11 Mar 2025 15:48:53. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 15:48:53. user signing in
+Time: 11 Mar 2025 15:48:57. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 11 Mar 2025 15:52:14. Rustie signed out.
+Time: 11 Mar 2025 16:00:00. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 16:00:00. user signing in
+Time: 11 Mar 2025 16:00:04. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 11 Mar 2025 16:08:10. Rustie signed out.
+Time: 11 Mar 2025 16:08:21. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 16:08:21. user signing in
+Time: 11 Mar 2025 16:08:25. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 11 Mar 2025 16:13:17. Rustie signed out.
+Time: 11 Mar 2025 16:13:28. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Mar 2025 16:13:28. user signing in
+Time: 11 Mar 2025 16:13:31. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
+Time: 12 Mar 2025 09:21:08. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 12 Mar 2025 09:21:08. user signing in
+Time: 12 Mar 2025 09:21:12. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.174.243, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 12 Mar 2025 13:59:05. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 12 Mar 2025 13:59:05. user signing in
+Time: 12 Mar 2025 13:59:09. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 12 Mar 2025 21:35:25. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 12 Mar 2025 21:35:25. user signing in
+Time: 12 Mar 2025 21:35:29. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 46.33.138.139, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 EdgA/134.0.0.0
+Time: 13 Mar 2025 11:05:42. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 13 Mar 2025 11:05:42. user signing in
+Time: 13 Mar 2025 11:05:46. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 13 Mar 2025 11:12:34. Rustie signed out.
+Time: 13 Mar 2025 17:18:10. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 13 Mar 2025 17:18:10. user signing in
+Time: 13 Mar 2025 17:18:14. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 13 Mar 2025 18:48:03. Rustie signed out.
+Time: 14 Mar 2025 16:39:30. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 14 Mar 2025 16:39:30. user signing in
+Time: 14 Mar 2025 16:39:34. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:82.0) Gecko/20100101 Firefox/82.0
+Time: 14 Mar 2025 20:15:41. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 14 Mar 2025 20:15:41. user signing in
+Time: 14 Mar 2025 20:15:45. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:82.0) Gecko/20100101 Firefox/82.0
+Time: 14 Mar 2025 20:22:33. Rustie signed out.
+Time: 15 Mar 2025 10:50:22. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 15 Mar 2025 10:50:22. user signing in
+Time: 15 Mar 2025 10:50:26. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 213.152.46.166, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 EdgA/134.0.0.0
+Time: 15 Mar 2025 10:59:48. Rustie signed out.
+Time: 15 Mar 2025 12:14:01. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 15 Mar 2025 12:14:01. user signing in
+Time: 15 Mar 2025 12:14:05. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:82.0) Gecko/20100101 Firefox/82.0
+Time: 15 Mar 2025 13:34:47. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 15 Mar 2025 13:34:47. user signing in
+Time: 15 Mar 2025 13:34:51. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:82.0) Gecko/20100101 Firefox/82.0
+Time: 15 Mar 2025 15:09:11. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 15 Mar 2025 15:09:11. user signing in
+Time: 15 Mar 2025 15:09:14. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 11; SAMSUNG SM-G973U) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/14.2 Chrome/87.0.4280.141 Mobile Safari/537.36
+Time: 15 Mar 2025 16:33:20. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 15 Mar 2025 16:33:20. user signing in
+Time: 15 Mar 2025 16:33:24. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:82.0) Gecko/20100101 Firefox/82.0
+Time: 15 Mar 2025 19:17:13. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 15 Mar 2025 19:17:13. user signing in
+Time: 15 Mar 2025 19:17:17. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:82.0) Gecko/20100101 Firefox/82.0
+Time: 16 Mar 2025 07:47:47. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 16 Mar 2025 07:47:47. user signing in
+Time: 16 Mar 2025 07:47:50. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:82.0) Gecko/20100101 Firefox/82.0
+Time: 16 Mar 2025 09:42:35. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 16 Mar 2025 09:42:35. user signing in
+Time: 16 Mar 2025 09:42:39. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:82.0) Gecko/20100101 Firefox/82.0
+Time: 16 Mar 2025 10:33:54. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 16 Mar 2025 10:33:54. user signing in
+Time: 16 Mar 2025 10:33:57. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:82.0) Gecko/20100101 Firefox/82.0
+Time: 16 Mar 2025 13:04:45. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 16 Mar 2025 13:04:45. user signing in
+Time: 16 Mar 2025 13:04:47. Sign-in fail:  Attempts: 1; RETRY SUGGESTED. 
+				Username: Rustie, 
+				from remote IP: 90.253.230.35, 
+				referrer url: https://newton.house/auth/signIn.php
+				with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 EdgA/134.0.0.0
+Time: 16 Mar 2025 13:05:08. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 16 Mar 2025 13:05:08. user signing in
+Time: 16 Mar 2025 13:05:12. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 EdgA/134.0.0.0
+Time: 17 Mar 2025 09:30:32. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 17 Mar 2025 09:30:32. user signing in
+Time: 17 Mar 2025 09:30:35. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.175.170, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 17 Mar 2025 11:33:18. Rustie signed out.
+Time: 17 Mar 2025 11:33:32. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 17 Mar 2025 11:33:32. user signing in
+Time: 17 Mar 2025 11:33:36. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.175.170, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 17 Mar 2025 11:52:09. Rustie signed out.
+Time: 17 Mar 2025 20:06:28. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 17 Mar 2025 20:06:28. user signing in
+Time: 17 Mar 2025 20:06:31. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 18 Mar 2025 09:12:50. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 18 Mar 2025 09:12:50. user signing in
+Time: 18 Mar 2025 09:12:53. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 18 Mar 2025 09:45:33. Rustie signed out.
+Time: 18 Mar 2025 09:52:20. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 18 Mar 2025 09:52:20. user signing in
+Time: 18 Mar 2025 09:52:23. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/apps/squeezebox/rip.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 18 Mar 2025 12:02:32. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 18 Mar 2025 12:02:32. user signing in
+Time: 18 Mar 2025 12:02:35. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 18 Mar 2025 12:30:17. Rustie signed out.
+Time: 18 Mar 2025 14:26:13. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 18 Mar 2025 14:26:13. user signing in
+Time: 18 Mar 2025 14:26:17. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 18 Mar 2025 16:48:16. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 18 Mar 2025 16:48:16. user signing in
+Time: 18 Mar 2025 16:48:20. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 18 Mar 2025 20:12:50. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 18 Mar 2025 20:12:50. user signing in
+Time: 18 Mar 2025 20:12:52. Sign-in fail:  Attempts: 1; RETRY SUGGESTED. 
+				Username: rustie, 
+				from remote IP: 192.168.0.1, 
+				referrer url: https://newton.house/apps/squeezebox/upload.php
+				with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 18 Mar 2025 20:13:01. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 18 Mar 2025 20:13:01. user signing in
+Time: 18 Mar 2025 20:13:05. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 18 Mar 2025 20:50:00. Rustie signed out.
+Time: 19 Mar 2025 08:07:02. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 19 Mar 2025 08:07:02. user signing in
+Time: 19 Mar 2025 08:07:05. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 EdgA/134.0.0.0
+Time: 19 Mar 2025 08:25:43. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 19 Mar 2025 08:25:43. user signing in
+Time: 19 Mar 2025 08:25:47. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Android 10; Mobile; rv:136.0) Gecko/136.0 Firefox/136.0
+Time: 19 Mar 2025 08:29:01. Rustie signed out.
+Time: 19 Mar 2025 09:19:30. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 19 Mar 2025 09:19:30. user signing in
+Time: 19 Mar 2025 09:19:33. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 19 Mar 2025 10:14:38. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 19 Mar 2025 10:14:38. user signing in
+Time: 19 Mar 2025 10:14:42. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 19 Mar 2025 14:04:38. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 19 Mar 2025 14:04:38. user signing in
+Time: 19 Mar 2025 14:04:42. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 19 Mar 2025 14:52:21. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 19 Mar 2025 14:52:21. user signing in
+Time: 19 Mar 2025 14:52:24. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 19 Mar 2025 19:35:52. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 19 Mar 2025 19:35:52. user signing in
+Time: 19 Mar 2025 19:35:56. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 20 Mar 2025 09:14:54. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 20 Mar 2025 09:14:54. user signing in
+Time: 20 Mar 2025 09:14:58. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 20 Mar 2025 14:16:42. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 20 Mar 2025 14:16:42. user signing in
+Time: 20 Mar 2025 14:16:46. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: http://newton.house/apps/bookmarks/add.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 20 Mar 2025 15:25:48. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 20 Mar 2025 15:25:48. user signing in
+Time: 20 Mar 2025 15:25:52. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 20 Mar 2025 15:43:44. Rustie signed out.
+Time: 21 Mar 2025 09:24:20. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 21 Mar 2025 09:24:20. user signing in
+Time: 21 Mar 2025 09:24:24. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 21 Mar 2025 11:25:34. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 21 Mar 2025 11:25:34. user signing in
+Time: 21 Mar 2025 11:25:38. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/apps/bookmarks/bookmarksApp.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 21 Mar 2025 12:27:41. Rustie signed out.
+Time: 21 Mar 2025 14:43:31. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 21 Mar 2025 14:43:31. user signing in
+Time: 21 Mar 2025 14:43:34. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 21 Mar 2025 15:35:29. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 21 Mar 2025 15:35:29. user signing in
+Time: 21 Mar 2025 15:35:33. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 21 Mar 2025 16:10:57. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 21 Mar 2025 16:10:57. user signing in
+Time: 21 Mar 2025 16:11:01. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 21 Mar 2025 17:12:18. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 21 Mar 2025 17:12:18. user signing in
+Time: 21 Mar 2025 17:12:22. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 22 Mar 2025 07:59:57. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 22 Mar 2025 07:59:57. user signing in
+Time: 22 Mar 2025 08:00:00. Sign-in success. 
+					User:Rustie @ brainbox, 
+					from remote IP: 192.168.0.19, 
+					referrer url: https://brainbox/apps/bookmarks/add.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 EdgA/134.0.0.0
+Time: 22 Mar 2025 08:06:37. Rustie signed out.
+Time: 24 Mar 2025 11:30:07. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 24 Mar 2025 11:30:07. user signing in
+Time: 24 Mar 2025 11:30:10. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.144.201, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 24 Mar 2025 11:43:51. Rustie signed out.
+Time: 24 Mar 2025 18:13:44. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 24 Mar 2025 18:13:44. user signing in
+Time: 24 Mar 2025 18:13:48. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 24 Mar 2025 19:04:47. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 24 Mar 2025 19:04:47. user signing in
+Time: 24 Mar 2025 19:04:51. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 24 Mar 2025 20:43:07. Rustie signed out.
+Time: 24 Mar 2025 21:02:30. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 24 Mar 2025 21:02:30. user signing in
+Time: 24 Mar 2025 21:02:34. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 109.144.212.111, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 EdgA/134.0.0.0
+Time: 24 Mar 2025 21:11:07. Rustie signed out.
+Time: 25 Mar 2025 09:14:03. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 25 Mar 2025 09:14:03. user signing in
+Time: 25 Mar 2025 09:14:07. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.166.95, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 25 Mar 2025 16:31:03. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 25 Mar 2025 16:31:03. user signing in
+Time: 25 Mar 2025 16:31:07. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 25 Mar 2025 17:43:34. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 25 Mar 2025 17:43:34. user signing in
+Time: 25 Mar 2025 17:43:38. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 25 Mar 2025 20:25:19. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 25 Mar 2025 20:25:19. user signing in
+Time: 25 Mar 2025 20:25:23. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 25 Mar 2025 21:28:23. Rustie signed out.
+Time: 26 Mar 2025 09:04:35. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Mar 2025 09:04:35. user signing in
+Time: 26 Mar 2025 09:04:39. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 26 Mar 2025 11:16:07. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Mar 2025 11:16:07. user signing in
+Time: 26 Mar 2025 11:16:10. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 26 Mar 2025 12:34:42. Rustie signed out.
+Time: 26 Mar 2025 14:43:10. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Mar 2025 14:43:10. user signing in
+Time: 26 Mar 2025 14:43:14. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/squeezebox/rip.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 26 Mar 2025 16:22:35. Rustie signed out.
+Time: 26 Mar 2025 18:34:20. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Mar 2025 18:34:20. user signing in
+Time: 26 Mar 2025 18:34:23. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 26 Mar 2025 20:02:47. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Mar 2025 20:02:47. user signing in
+Time: 26 Mar 2025 20:02:50. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 EdgA/134.0.0.0
+Time: 26 Mar 2025 20:09:37. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Mar 2025 20:09:37. user signing in
+Time: 26 Mar 2025 20:09:40. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 26 Mar 2025 20:24:21. Rustie signed out.
+Time: 27 Mar 2025 09:58:42. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Mar 2025 09:58:42. user signing in
+Time: 27 Mar 2025 09:58:45. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 27 Mar 2025 17:23:07. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Mar 2025 17:23:07. user signing in
+Time: 27 Mar 2025 17:23:11. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/squeezebox/upload.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 28 Mar 2025 09:37:40. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 28 Mar 2025 09:37:40. user signing in
+Time: 28 Mar 2025 09:37:44. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/apps/passwords/add.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 28 Mar 2025 10:16:42. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 28 Mar 2025 10:16:42. user signing in
+Time: 28 Mar 2025 10:16:46. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 82.132.230.169, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 EdgA/134.0.0.0
+Time: 28 Mar 2025 11:26:04. Rustie signed out.
+Time: 28 Mar 2025 14:13:53. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 28 Mar 2025 14:13:53. user signing in
+Time: 28 Mar 2025 14:13:56. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 EdgA/134.0.0.0
+Time: 29 Mar 2025 00:19:12. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 29 Mar 2025 00:19:12. user signing in
+Time: 29 Mar 2025 00:19:15. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 EdgA/134.0.0.0
+Time: 30 Mar 2025 12:03:16. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 30 Mar 2025 12:03:16. user signing in
+Time: 30 Mar 2025 12:03:20. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 EdgA/134.0.0.0
+Time: 30 Mar 2025 21:34:25. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 30 Mar 2025 21:34:25. user signing in
+Time: 30 Mar 2025 21:34:29. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Android 10; Mobile; rv:136.0) Gecko/136.0 Firefox/136.0
+Time: 30 Mar 2025 21:37:55. Rustie signed out.
+Time: 31 Mar 2025 14:12:17. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 31 Mar 2025 14:12:17. user signing in
+Time: 31 Mar 2025 14:12:21. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 31 Mar 2025 14:19:41. Rustie signed out.
+Time: 31 Mar 2025 23:25:32. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 31 Mar 2025 23:25:32. user signing in
+Time: 31 Mar 2025 23:25:35. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 01 Apr 2025 10:56:27. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 01 Apr 2025 10:56:27. user signing in
+Time: 01 Apr 2025 10:56:31. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 94.119.149.72, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 01 Apr 2025 13:32:13. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 01 Apr 2025 13:32:13. user signing in
+Time: 01 Apr 2025 13:32:17. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 01 Apr 2025 14:08:33. Rustie signed out.
+Time: 02 Apr 2025 14:50:31. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Apr 2025 14:50:31. user signing in
+Time: 02 Apr 2025 14:50:35. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 02 Apr 2025 17:32:28. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 Apr 2025 17:32:28. user signing in
+Time: 02 Apr 2025 17:32:32. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/movies/wishlist.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 03 Apr 2025 09:41:25. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 03 Apr 2025 09:41:25. user signing in
+Time: 03 Apr 2025 09:41:29. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/tweak/restart.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 03 Apr 2025 12:43:01. Rustie signed out.
+Time: 03 Apr 2025 16:43:17. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 03 Apr 2025 16:43:17. user signing in
+Time: 03 Apr 2025 16:43:21. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 03 Apr 2025 20:25:00. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 03 Apr 2025 20:25:00. user signing in
+Time: 03 Apr 2025 20:25:04. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 04 Apr 2025 09:50:15. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 Apr 2025 09:50:15. user signing in
+Time: 04 Apr 2025 09:50:19. Sign-in success. 
+					User:administrator @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 04 Apr 2025 09:51:00. Administrator signed out.
+Time: 04 Apr 2025 09:51:32. recovered password for user - administrator
+Time: 04 Apr 2025 09:51:57. recovered password for user - rustie
+Time: 04 Apr 2025 09:52:14. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 Apr 2025 09:52:14. user signing in
+Time: 04 Apr 2025 09:52:17. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 04 Apr 2025 11:21:58. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 Apr 2025 11:21:58. user signing in
+Time: 04 Apr 2025 11:22:01. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 04 Apr 2025 12:09:13. Rustie signed out.
+Time: 04 Apr 2025 16:38:56. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 Apr 2025 16:38:56. user signing in
+Time: 04 Apr 2025 16:39:00. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 04 Apr 2025 18:26:40. Rustie signed out.
+Time: 05 Apr 2025 10:02:21. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 05 Apr 2025 10:02:21. user signing in
+Time: 05 Apr 2025 10:02:24. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 167.98.155.106, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 EdgA/134.0.0.0
+Time: 06 Apr 2025 10:03:42. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 06 Apr 2025 10:03:42. user signing in
+Time: 06 Apr 2025 10:03:46. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 82.132.234.152, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Mobile Safari/537.36 EdgA/134.0.0.0
+Time: 06 Apr 2025 15:54:34. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 06 Apr 2025 15:54:34. user signing in
+Time: 06 Apr 2025 15:54:38. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 07 Apr 2025 14:36:20. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 Apr 2025 14:36:20. user signing in
+Time: 07 Apr 2025 14:36:23. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 08 Apr 2025 09:24:34. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 08 Apr 2025 09:24:34. user signing in
+Time: 08 Apr 2025 09:24:38. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 08 Apr 2025 12:16:16. Rustie signed out.
+Time: 08 Apr 2025 16:10:13. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 08 Apr 2025 16:10:13. user signing in
+Time: 08 Apr 2025 16:10:17. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 08 Apr 2025 22:14:01. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 08 Apr 2025 22:14:01. user signing in
+Time: 08 Apr 2025 22:14:05. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 09 Apr 2025 09:43:14. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 09 Apr 2025 09:43:14. user signing in
+Time: 09 Apr 2025 09:43:18. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 09 Apr 2025 12:51:11. Rustie signed out.
+Time: 09 Apr 2025 21:35:08. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 09 Apr 2025 21:35:09. user signing in
+Time: 09 Apr 2025 21:35:12. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36
+Time: 10 Apr 2025 16:32:30. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 10 Apr 2025 16:32:30. user signing in
+Time: 10 Apr 2025 16:32:34. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 10 Apr 2025 16:47:00. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 10 Apr 2025 16:47:00. user signing in
+Time: 10 Apr 2025 16:47:04. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 11 Apr 2025 13:45:47. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 11 Apr 2025 13:45:47. user signing in
+Time: 11 Apr 2025 13:45:51. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 12 Apr 2025 10:00:52. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 12 Apr 2025 10:00:52. user signing in
+Time: 12 Apr 2025 10:00:56. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 82.132.185.229, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+Time: 12 Apr 2025 14:01:44. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 12 Apr 2025 14:01:44. user signing in
+Time: 12 Apr 2025 14:01:48. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 14 Apr 2025 09:28:15. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 14 Apr 2025 09:28:15. user signing in
+Time: 14 Apr 2025 09:28:18. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 14 Apr 2025 10:11:32. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 14 Apr 2025 10:11:32. user signing in
+Time: 14 Apr 2025 10:11:36. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 14 Apr 2025 12:03:56. Rustie signed out.
+Time: 15 Apr 2025 13:38:50. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 15 Apr 2025 13:38:50. user signing in
+Time: 15 Apr 2025 13:38:54. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/apps/people/peopleApp.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 15 Apr 2025 20:00:32. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 15 Apr 2025 20:00:32. user signing in
+Time: 15 Apr 2025 20:00:35. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 15 Apr 2025 20:18:18. Rustie signed out.
+Time: 15 Apr 2025 21:46:59. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 15 Apr 2025 21:46:59. user signing in
+Time: 15 Apr 2025 21:47:02. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 109.144.221.176, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+Time: 16 Apr 2025 08:00:09. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 16 Apr 2025 08:00:09. user signing in
+Time: 16 Apr 2025 08:00:12. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 17 Apr 2025 08:25:08. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 17 Apr 2025 08:25:08. user signing in
+Time: 17 Apr 2025 08:25:12. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 17 Apr 2025 09:40:22. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 17 Apr 2025 09:40:22. user signing in
+Time: 17 Apr 2025 09:40:26. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/apps/notes/notesApp.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 23 Apr 2025 11:04:56. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 23 Apr 2025 11:04:56. user signing in
+Time: 23 Apr 2025 11:05:00. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/tweak/services.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 23 Apr 2025 18:03:07. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 23 Apr 2025 18:03:07. user signing in
+Time: 23 Apr 2025 18:03:11. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/tweak/services.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 24 Apr 2025 08:14:32. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 24 Apr 2025 08:14:32. user signing in
+Time: 24 Apr 2025 08:14:35. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/tweak/services.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 24 Apr 2025 08:30:35. Rustie signed out.
+Time: 24 Apr 2025 10:25:59. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 24 Apr 2025 10:25:59. user signing in
+Time: 24 Apr 2025 10:26:02. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/tweak/services.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 24 Apr 2025 10:26:02. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 24 Apr 2025 10:26:02. user signing in
+Time: 24 Apr 2025 10:26:06. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/tweak/services.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 24 Apr 2025 11:50:50. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 24 Apr 2025 11:50:50. user signing in
+Time: 24 Apr 2025 11:50:54. Sign-in success. 
+					User:administrator @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 25 Apr 2025 09:39:59. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 25 Apr 2025 09:39:59. user signing in
+Time: 25 Apr 2025 09:40:03. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 25 Apr 2025 11:37:27. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 25 Apr 2025 11:37:27. user signing in
+Time: 25 Apr 2025 11:37:31. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 25 Apr 2025 11:41:47. Rustie signed out.
+Time: 25 Apr 2025 12:21:14. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 25 Apr 2025 12:21:14. user signing in
+Time: 25 Apr 2025 12:21:16. Sign-in fail:  Attempts: 1; RETRY SUGGESTED. 
+				Username: administrator, 
+				from remote IP: 109.224.131.103, 
+				referrer url: https://newton.house/auth/signIn.php
+				with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 25 Apr 2025 12:21:34. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 25 Apr 2025 12:21:34. user signing in
+Time: 25 Apr 2025 12:21:38. Sign-in success. 
+					User:administrator @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 26 Apr 2025 20:33:12. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 26 Apr 2025 20:33:12. user signing in
+Time: 26 Apr 2025 20:33:16. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 26 Apr 2025 20:33:46. Rustie signed out.
+Time: 27 Apr 2025 17:43:13. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Apr 2025 17:43:13. user signing in
+Time: 27 Apr 2025 17:43:16. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+Time: 27 Apr 2025 18:09:48. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 27 Apr 2025 18:09:48. user signing in
+Time: 27 Apr 2025 18:09:52. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 90.253.230.35, 
+					referrer url: https://newton.house/apps/inBox/emailApp.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+Time: 27 Apr 2025 18:29:51. Rustie signed out.
+Time: 28 Apr 2025 16:46:21. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 28 Apr 2025 16:46:21. user signing in
+Time: 28 Apr 2025 16:46:24. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 29 Apr 2025 10:32:51. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 29 Apr 2025 10:32:51. user signing in
+Time: 29 Apr 2025 10:32:55. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 29 Apr 2025 11:45:52. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 29 Apr 2025 11:45:52. user signing in
+Time: 29 Apr 2025 11:45:56. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 29 Apr 2025 12:26:31. Rustie signed out.
+Time: 29 Apr 2025 17:53:16. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 29 Apr 2025 17:53:16. user signing in
+Time: 29 Apr 2025 17:53:20. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 29 Apr 2025 20:08:02. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 29 Apr 2025 20:08:02. user signing in
+Time: 29 Apr 2025 20:08:05. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 30 Apr 2025 11:18:10. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 30 Apr 2025 11:18:10. user signing in
+Time: 30 Apr 2025 11:18:14. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 30 Apr 2025 11:50:25. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 30 Apr 2025 11:50:25. user signing in
+Time: 30 Apr 2025 11:50:28. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/tweak/services.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 30 Apr 2025 11:50:28. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 30 Apr 2025 11:50:28. user signing in
+Time: 30 Apr 2025 11:50:32. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/tweak/services.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 30 Apr 2025 13:40:12. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 30 Apr 2025 13:40:12. user signing in
+Time: 30 Apr 2025 13:40:16. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/tweak/services.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 30 Apr 2025 13:53:23. Rustie signed out.
+Time: 30 Apr 2025 13:53:37. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 30 Apr 2025 13:53:37. user signing in
+Time: 30 Apr 2025 13:53:41. Sign-in success. 
+					User:Administrator @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 30 Apr 2025 15:22:42. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 30 Apr 2025 15:22:42. user signing in
+Time: 30 Apr 2025 15:22:45. Sign-in success. 
+					User:administrator @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 30 Apr 2025 20:12:53. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 30 Apr 2025 20:12:53. user signing in
+Time: 30 Apr 2025 20:12:56. Sign-in success. 
+					User:administrator @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/tweak/services.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 01 May 2025 08:53:37. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 01 May 2025 08:53:37. user signing in
+Time: 01 May 2025 08:53:41. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 01 May 2025 11:06:49. Rustie signed out.
+Time: 01 May 2025 11:06:59. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 01 May 2025 11:06:59. user signing in
+Time: 01 May 2025 11:07:03. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 01 May 2025 12:03:35. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 01 May 2025 12:03:35. user signing in
+Time: 01 May 2025 12:03:38. Sign-in success. 
+					User:Administrator @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 02 May 2025 11:10:25. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 May 2025 11:10:25. user signing in
+Time: 02 May 2025 11:10:29. Sign-in success. 
+					User:administrator @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 02 May 2025 11:51:55. Administrator signed out.
+Time: 02 May 2025 11:52:07. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 May 2025 11:52:07. user signing in
+Time: 02 May 2025 11:52:09. still using admin password, redirecting  to reset password warning page
+Time: 02 May 2025 11:52:51. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 May 2025 11:52:51. Request received to change administrator-set password for Big Ears 
+Time: 02 May 2025 11:52:51. old password is password PLEASE DON'T LEAVE THIS IN ON PRODUCTION, WE CAN'T RPORT PASSWORDS HERE 
+
+Time: 02 May 2025 11:52:51. new password is xethooma PLEASE DON'T LEAVE THIS IN ON PRODUCTION, WE CAN'T RPORT PASSWORDS HERE 
+
+Time: 02 May 2025 11:52:51. Getting user data for Big Ears from users table
+Time: 02 May 2025 11:52:51. verify the user data collected is the same as the signed in user
+Time: 02 May 2025 11:52:51. verify  the supplied password
+Time: 02 May 2025 11:52:52. create new encrypted key 
+Time: 02 May 2025 11:52:54. hash the new password
+Time: 02 May 2025 11:52:56. try to update users table with new password hash and Defuse protected key
+Time: 02 May 2025 11:53:04. success, admin-set password flag changed, new Defuse protected key saved to SESSION
+Time: 02 May 2025 11:53:37. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 May 2025 11:53:37. user signing in
+Time: 02 May 2025 11:53:41. Sign-in success. 
+					User:Big Ears @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 02 May 2025 11:53:53. Big Ears signed out.
+Time: 02 May 2025 11:54:10. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 May 2025 11:54:10. user signing in
+Time: 02 May 2025 11:54:14. Sign-in success. 
+					User:administrator @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 02 May 2025 15:41:33. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 02 May 2025 15:41:33. user signing in
+Time: 02 May 2025 15:41:37. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 148.252.252.190, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+Time: 04 May 2025 09:23:03. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 May 2025 09:23:03. user signing in
+Time: 04 May 2025 09:23:05. Sign-in fail:  Attempts: 1; RETRY SUGGESTED. 
+				Username: Rustie, 
+				from remote IP: 94.119.174.236, 
+				referrer url: https://newton.house/auth/signIn.php
+				with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+Time: 04 May 2025 09:23:22. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 04 May 2025 09:23:22. user signing in
+Time: 04 May 2025 09:23:25. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 94.119.174.236, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36 EdgA/135.0.0.0
+Time: 04 May 2025 09:24:55. Rustie signed out.
+Time: 05 May 2025 09:04:22. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 05 May 2025 09:04:22. user signing in
+Time: 05 May 2025 09:04:26. Sign-in success. 
+					User:administrator @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 05 May 2025 09:32:20. Administrator signed out.
+Time: 05 May 2025 09:39:13. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 05 May 2025 09:39:13. user signing in
+Time: 05 May 2025 09:39:17. Sign-in success. 
+					User:administrator @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 05 May 2025 11:01:52. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 05 May 2025 11:01:52. user signing in
+Time: 05 May 2025 11:01:56. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 05 May 2025 11:25:24. Rustie signed out.
+Time: 05 May 2025 11:25:36. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 05 May 2025 11:25:36. user signing in
+Time: 05 May 2025 11:25:40. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 05 May 2025 13:10:58. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 05 May 2025 13:10:58. user signing in
+Time: 05 May 2025 13:11:01. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 05 May 2025 16:13:39. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 05 May 2025 16:13:39. user signing in
+Time: 05 May 2025 16:13:43. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 06 May 2025 10:56:15. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 06 May 2025 10:56:15. user signing in
+Time: 06 May 2025 10:56:19. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/sharing/groupNames.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 06 May 2025 13:36:02. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 06 May 2025 13:36:02. user signing in
+Time: 06 May 2025 13:36:06. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/sharing/groupNames.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 06 May 2025 20:22:44. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 06 May 2025 20:22:44. user signing in
+Time: 06 May 2025 20:22:48. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/sharing/groupNames.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 06 May 2025 22:13:09. Rustie signed out.
+Time: 07 May 2025 06:58:19. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 May 2025 06:58:19. user signing in
+Time: 07 May 2025 06:58:22. Sign-in success. 
+					User:Rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/sharing/groupNames.php with Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+Time: 07 May 2025 09:24:47. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 May 2025 09:24:47. user signing in
+Time: 07 May 2025 09:24:50. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 07 May 2025 09:24:54. Rustie signed out.
+Time: 07 May 2025 09:29:47. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 May 2025 09:29:47. user signing in
+Time: 07 May 2025 09:29:50. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 07 May 2025 10:40:43. Rustie signed out.
+Time: 07 May 2025 10:40:58. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 May 2025 10:40:58. user signing in
+Time: 07 May 2025 10:41:02. Sign-in success. 
+					User:administrator @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 07 May 2025 11:18:20. Administrator signed out.
+Time: 07 May 2025 11:18:32. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 May 2025 11:18:32. user signing in
+Time: 07 May 2025 11:18:36. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 07 May 2025 14:53:21. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 May 2025 14:53:21. user signing in
+Time: 07 May 2025 14:53:25. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/sharing/userGroups.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 07 May 2025 17:06:34. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 07 May 2025 17:06:34. user signing in
+Time: 07 May 2025 17:06:38. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 192.168.0.1, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 08 May 2025 09:10:11. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 08 May 2025 09:10:11. user signing in
+Time: 08 May 2025 09:10:15. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 08 May 2025 09:56:15. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 08 May 2025 09:56:15. user signing in
+Time: 08 May 2025 09:56:19. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/sharing/public.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36
+Time: 08 May 2025 12:24:55. Rustie signed out.
+Time: 09 May 2025 09:13:19. ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Time: 09 May 2025 09:13:19. user signing in
+Time: 09 May 2025 09:13:23. Sign-in success. 
+					User:rustie @ newton.house, 
+					from remote IP: 109.224.131.103, 
+					referrer url: https://newton.house/auth/signIn.php with Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36

@@ -1,0 +1,77 @@
+/* media radio audio player */
+section.radio {
+  border: 2px solid var(--colour1); 
+  margin-bottom: 15px;
+  padding: 15px;
+}
+#radio-container {
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0px;
+  width: 100%;
+  max-width: 500px;
+  background: var(--colour6);
+}
+
+#radio-container label {
+  display: inline-block;
+  color: var(--colour2);
+  padding: 5px;
+}
+#radio-container legend {
+	font-weight: bold;
+}
+#radio-container a {
+  color: var(--colour2)
+}
+#radio-container select {
+  display: block;
+  width: 100%;
+  height: 40px;
+}
+#radio-container audio {
+  display: block;
+  margin-left:auto;
+  margin-right:auto;
+}
+/* station icon / image */
+#radio-container #icon-container {
+  width: 100%;
+  background: blueviolet;
+}
+/* all buttons */
+#radio-container button {
+  color: var(--colour6);
+  background: var(--colour2);
+}
+/* centered image , nb display: block is nec, who knew ? */
+#radio-container img {
+  display: block;
+  min-width: 240px;
+  max-width: 380px;
+  margin-left:auto;
+  margin-right:auto;
+}
+/* show the station name */
+#radio-container #nowPlaying {
+  padding: 10px;
+  font-size: 3vh;
+  color: var(--colour1)
+}
+#radio-container #stationInfo label {
+  display: block;
+}
+
+#recorder-container{
+/*    width:500px;*/
+}
+#audio-source {
+    width:500px;
+    height:40px;
+    background: lightgrey;
+}
+#audio-visualiser {
+    width: 100%;
+    height: 100px;
+    background: darkgrey;
+}

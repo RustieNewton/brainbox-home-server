@@ -1,0 +1,7 @@
+# allow apache to rip a CD
+www-data ALL	= NOPASSWD: /usr/bin/getDiscID
+www-data ALL	= NOPASSWD: /usr/bin/cdparanoia
+www-data ALL	= NOPASSWD: /usr/bin/eject
+
+# belt and braces, allow the bash ripping program, it contains 
+www-data ALL	= NOPASSWD: /var/www/brainbox/apps/squeezebox/cde.sh

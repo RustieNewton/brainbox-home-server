@@ -1,0 +1,15 @@
+/*
+    notes.css
+*/
+
+
+#add-container {
+    margin-top: 5px;
+}
+.bb-modal-content #update {
+    background: var(--colour2);
+}
+.bb-modal-content #delete {
+    background: var(--colour7);
+}
+

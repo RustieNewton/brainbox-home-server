@@ -1,0 +1,74 @@
+can we formulate a function to convert an english lang query NLQ into the correct rrule variables ?
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Daily
+For 10 occurrences:			RRULE:FREQ=DAILY;						COUNT=10
+Until December 24, 1997:		RRULE:FREQ=DAILY;						UNTIL=19971224T000000Z
+Every other day - forever:		RRULE:FREQ=DAILY;	INTERVAL=2
+Every 10 days, 5 occurrences:		RRULE:FREQ=DAILY;	INTERVAL=10;				COUNT=5
+
+Weekly by day of week
+on Monday for 10 x			RRULE:FREQ=WEEKLY;BYDAY=MO 					COUNT=10; 
+on Saturday until December 24, 1997	RRULE:FREQ=WEEKLY;BYDAY=SA 					UNTIL=19971224T000000Z
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Monthly by day of week
+On 1st Fr   10x				RRULE:FREQ=MONTHLY;BYDAY=1FR;					COUNT=10;
+on 1st and last Su, Evy other 10x	RRULE:FREQ=MONTHLY;BYDAY=1SU,-1SU;	INTERVAL=2;		COUNT=10;
+On 2nd to last Mo  6x			RRULE:FREQ=MONTHLY;BYDAY=-2MO;					COUNT=10;
+
+Monthly by day of month
+On 2nd and 15th 10x			RRULE:FREQ=MONTHLY;BYMONTHDAY=2,15;				COUNT=10;
+On first and last day 10x 		RRULE:FREQ=MONTHLY;BYMONTHDAY=1,-1;				COUNT=10;
+On third from last day, forever:	RRULE:FREQ=MONTHLY;BYMONTHDAY=-3;
+on 10th-12th ev 18 mnth 10x		RRULE:FREQ=MONTHLY;BYMONTHDAY=10,11,12	INTERVAL=18		COUNT=10;
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Yearly by mnth and day of mnth (this day)
+on dd of mmm				RRULE:FREQ=YEARLY;BYMONTH=12;BYMONTHDAY=8
+
+Yearly by mnth and day of week
+in Jan and Feb ev day			RRULE:FREQ=YEARLY;BYMONTH=1,2;BYDAY=SU,MO,TU,WE,TH,FR,SA		
+in mar ev Th				RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=TH
+in nov on 1st Tu after a Mo Evy 4 yrs	RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=TU;BYMONTHDAY=2,3,4,5,6,7,8 	INTERVAL=4;(U.S. Presidential Election day)
+
+Yearly by week number
+Mo of wk 20				RRULE:FREQ=YEARLY;BYWEEKNO=20;BYDAY=MO
+
+yearly by day of year
+On the 20th Mo of yr			RRULE;FREQ=YEARLY;BYDAY=20MO
+on the 45th day of the year		RRULE;FREQ=YEARLY;BYYEARDAY=45
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+sentence structure for repeating events
+Event repeats	
+		hourly
+		daily				every	other	day	for	n times
+		weekly	on mo and su			3rd	wk	
+		mnthly	on DoM, DoM			4th	mnth	until	date
+		mnthly	2MO, 3MO
+		yrly	in mm, on dyname			yr		
+
+
+all poss values for each variable
+	FREQ		YEARLY MONTHLY WEEKLY DAILY HOURLY MINUTELY SECONDLY
+	BYDAY		MO,TU,WE,TH,FR,SA,SU -1-5MO, -1-5TU, -1-5WE, -1-5TH, -1-5FR, -1-5SA, -1-5SU
+	BYMONTH		1-12
+	BYMONTHDAY	1-31
+	BYYEARDAY	1-366
+	BYSETPOS	ie the 3rd of a result set after calc the days
+
+	BYHOUR
+	BYMINUTE
+	BYSECOND
+
+	INTERVAL	1-n, other, second, third, fourth, fifth, ....
+
+	COUNT		1-n
+
+	UNTIL		YYYYMMDDTHHMMSSTZ
+
+	EXDATE		YYYYMMDDTHHMMSSTZ,YYYYMMDDTHHMMSSTZ,YYYYMMDDTHHMMSSTZ,YYYYMMDDTHHMMSSTZ ...
+
+	WKST		=SU;
+

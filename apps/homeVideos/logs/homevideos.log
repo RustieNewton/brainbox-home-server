@@ -1,0 +1,6 @@
+[15-Aug-2025 09:29:52 Europe/London] PHP Warning:  Undefined variable $filepath in /var/www/brainbox/apps/homeVideos/ep.php on line 73
+[15-Aug-2025 09:29:52 Europe/London] PHP Fatal error:  Uncaught TypeError: getMp4CreationTime(): Argument #1 ($filepath) must be of type string, null given, called in /var/www/brainbox/apps/homeVideos/ep.php on line 73 and defined in /var/www/brainbox/apps/homeVideos/lib/homemoviesLib.php:2
+Stack trace:
+#0 /var/www/brainbox/apps/homeVideos/ep.php(73): getMp4CreationTime()
+#1 {main}
+  thrown in /var/www/brainbox/apps/homeVideos/lib/homemoviesLib.php on line 2

@@ -1,0 +1,25 @@
+[12-May-2025 13:37:40 Europe/London] PHP Warning:  Undefined variable $stmt in /var/www/brainbox/recover/ep.php on line 88
+[12-May-2025 13:37:40 Europe/London] PHP Warning:  Undefined variable $connection in /var/www/brainbox/recover/ep.php on line 90
+[12-May-2025 13:37:40 Europe/London] PHP Fatal error:  Uncaught TypeError: mysqli_close(): Argument #1 ($mysql) must be of type mysqli, null given in /var/www/brainbox/recover/ep.php:90
+Stack trace:
+#0 /var/www/brainbox/recover/ep.php(90): mysqli_close()
+#1 {main}
+  thrown in /var/www/brainbox/recover/ep.php on line 90
+[12-May-2025 13:38:30 Europe/London] PHP Warning:  Undefined variable $connection in /var/www/brainbox/recover/ep.php on line 90
+[12-May-2025 13:38:30 Europe/London] PHP Fatal error:  Uncaught TypeError: mysqli_close(): Argument #1 ($mysql) must be of type mysqli, null given in /var/www/brainbox/recover/ep.php:90
+Stack trace:
+#0 /var/www/brainbox/recover/ep.php(90): mysqli_close()
+#1 {main}
+  thrown in /var/www/brainbox/recover/ep.php on line 90
+[12-May-2025 16:28:12 Europe/London] PHP Warning:  Undefined array key "directoryToScan" in /var/www/brainbox/recover/ep.php on line 91
+[12-May-2025 16:28:12 Europe/London] PHP Warning:  Undefined array key "homeDirectory" in /var/www/brainbox/recover/ep.php on line 96
+[12-May-2025 16:28:37 Europe/London] PHP Warning:  Undefined array key "homeDirectory" in /var/www/brainbox/recover/ep.php on line 96
+[12-May-2025 16:29:19 Europe/London] PHP Warning:  Undefined array key "homeDir" in /var/www/brainbox/recover/ep.php on line 96
+[13-May-2025 10:22:24 Europe/London] PHP Warning:  Undefined array key "directoryName" in /var/www/brainbox/recover/ep.php on line 75
+[13-May-2025 10:22:24 Europe/London] PHP Warning:  Undefined array key "fileName" in /var/www/brainbox/recover/ep.php on line 79
+[13-May-2025 10:40:27 Europe/London] PHP Warning:  Undefined variable $command in /var/www/brainbox/recover/ep.php on line 82
+[13-May-2025 10:40:27 Europe/London] PHP Fatal error:  Uncaught ValueError: exec(): Argument #1 ($command) cannot be empty in /var/www/brainbox/recover/ep.php:82
+Stack trace:
+#0 /var/www/brainbox/recover/ep.php(82): exec()
+#1 {main}
+  thrown in /var/www/brainbox/recover/ep.php on line 82

@@ -1,0 +1,3 @@
+www-data ALL=(ALL) NOPASSWD: /bin/systemctl start rsync.service
+www-data ALL=(ALL) NOPASSWD: /bin/systemctl stop rsync.service
+www-data ALL=(ALL) NOPASSWD: /bin/systemctl restart rsync.service

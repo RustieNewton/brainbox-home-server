@@ -1,0 +1,7 @@
+USE mailserver;
+CREATE OR REPLACE USER `mailuser`@`127.0.0.1` IDENTIFIED BY '12345';
+Grants for mailuser@127.0.0.1;
+GRANT USAGE ON *.* TO `mailuser`@`127.0.0.1` IDENTIFIED BY PASSWORD '*00A51F3F48415C7D4E8908980D443C29C69B60C9';
+GRANT SELECT ON `mailserver`.* TO `mailuser`@`127.0.0.1`;
+GRANT SELECT ON `domains`.`domain` TO `mailuser`@`127.0.0.1`;
+FLUSH PRIVILEGES;

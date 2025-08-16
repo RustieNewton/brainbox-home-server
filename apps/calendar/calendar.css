@@ -1,0 +1,453 @@
+#calendars-container {
+	display: grid;
+	grid-gap: 10px;
+	grid-template-columns: auto auto ; /* 2 boxes wide  */
+    padding: 5px;
+}
+#calendars-container span {
+    height: 40px;
+    margin-top: 5px;
+}
+#calendars-container button {
+    margin-top: 5px;
+    max-width: 50px;
+    height: 40px;
+    border: none;
+    background: var(--colour4);
+}
+#add-container {
+    margin-top: 5px;
+}
+
+/*#################################################################
+calendar display
+###################################################################*/
+
+/*the row containing the month name and fwd back arrows*/
+#cal-header {
+  padding: 10px 0px;
+  width: 100%;
+  background: var(--colour6);
+  color: var(--colour2);
+  font-size: 40px;
+  text-align: center;
+}
+.left-arrow {
+	float:left;
+	margin-left:10px;
+	color: var(--colour2);
+	cursor:pointer;
+}
+.right-arrow {
+	float:right;
+	margin-right:10px;
+	color: var(--colour2);
+	cursor:pointer;
+}
+/* month letters to navigate to another month in the year */
+.monthSelector {
+	display: inline-block;
+	margin: 0;
+	width: auto;
+	padding: 5px;
+	background: inherit;
+	border: 1px solid  var(--colour1);
+	font-size: 20px;
+	color: var(--colour2);
+}
+/* grid container for month view */
+.calendar-month-container {
+	display: grid;
+	grid-gap: 8px;
+	grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+  	grid-auto-flow: column;
+}
+.calendar-week-container {
+	display: grid;
+	grid-gap: 8px;
+	grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: repeat(13, 1fr);
+  	grid-auto-flow: column;
+}
+
+
+/* the table of calendars to colour select or delete in a modal */
+/* the calendar name <span> */
+.calendar-modal-row {
+	vertical-align: top;
+}
+.calendar-modal-row::first-child {
+	width:200px;
+}
+/* calendar is selected to display, the element is a <span> */
+.selectCalendar {
+	height: 25px;
+	width: 50px;
+	background: gray;
+	cursor: pointer;
+}
+
+.selectCalendar.selected {
+	background: blue;
+	color: white;
+}
+.selectColour {
+	height: 25px;
+	width: 25px;
+}
+
+/* 5 cols of weeks divided into 7 days WITH 1st col of daynames Mo-Su*/
+.calander-week-col {
+	margin: 0;
+	vertical-align: top;
+}
+ /*cell to hold wk num and days */
+.weekNum, .weekday, .weekend {
+	margin: 0;
+	height: 70px;
+	padding-top: 15px;
+	text-align: center;
+	border-bottom: 2px solid  var(--colour4);
+}
+.weekNum {
+	background: var(--colour4);
+	color: var(--colour5);
+	font-size: 2.0vw;
+}
+.weekday {
+	background: var(--colour6);
+}
+.weekend {
+	background: #CCC; /*darker grey */
+}
+/*label carries the day number in a cell */
+.weekday > label, .weekend > label {
+	display: block;
+	color: var(--colour1);
+}
+/*span carries the event in a cell */
+.weekday > div, .weekend > div  {
+	background: chocolate;
+    border: crimson 1px solid;
+    font-size: x-small;
+    display: inline-flex;
+    align-content: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-right: 3px;
+    padding: 2px 5px;
+	cursor: pointer;
+}
+.blankday {
+	background: darkgrey;
+}
+.blankday > label {
+	color: var(--colour1);
+}
+/* highlight active day class="weekday active" or class="weekend active"  */
+.weekend.active, .weekday.active {
+	background: var(--colour2);
+}
+.weekend.all-day, .weekday.all-day {
+	background: var(--colour2);
+}
+/* the event text is in a span inside a div with class=weekend active  */
+.weekend.active span, .weekday.active span {
+	color:var(--colour5);
+}
+
+.choose-date-btn {
+	background:blue;
+	color:white;
+	height:30px;
+	display:inline-block;
+	cursor:pointer;
+}
+
+.calander-week-col {
+	margin: 0;
+	vertical-align: top;
+}
+
+.dayName {
+	background:var(--colour4);
+}
+
+/* week view, header across 7 days with week number ie Week:34 */
+.weekHeader {
+  padding:8px;
+  background: var(--colour4);
+  text-align:center;
+  font-size: 1.5vw; /*var font size v=variable  w=width h=height */
+  color: var(--colour5);
+  cursor: pointer;
+}
+
+/*the cell containing dayname and number ie Mon 15*/
+.dayHeader {
+	height:35px;
+	padding:5px;
+	background: var(--colour4);
+	border-top: 1px solid var(--colour5);
+	text-align:center;
+	font-size:20px;
+	color: var(--colour5);
+}
+/*give the current day a different colour */
+.dayHeader.active {
+	background: var(--colour3);
+}
+
+/* ##############################  calendar day  AND  week view  ####################################################*/
+.calendar-day-container {
+	display: grid;
+	grid-gap: 5px;
+	grid-template-columns: repeat(1, 1fr); /*  1 col of joy */
+	grid-template-rows: auto auto;
+}
+/* hour boxes */
+.hour-container {
+	height:50px; /* prob only 1 event */
+	border-bottom: 1px solid var(--colour4);
+	background: var(--colour6);
+}
+.calendar-day-container label, .calendar-week-container label {
+	display: block;
+	background: inherit;
+	padding: 3px;
+	color: var(--colour1);
+	font-weight: bold;
+	float: left;
+}
+/* all day event day view */
+.calendar-day-container .event.all-day {  /* a class of both event and all-day which is a child of calendar-day-container */
+	background: inherit;
+	float: right;
+	border: 1px solid var(--colour4);
+	padding: 2px;
+	font-size: 1vw;
+}
+/* event in hour box */
+.calendar-day-container span, .calendar-week-container span {
+	display:block !important;
+	margin-left: 10px;
+	background:inherit;
+	font-size:15px;
+	color:var(--colour1);
+	cursor: pointer;
+}
+
+/* #####################################  CALENDAR MODAL #########################################*/
+
+
+
+/* choose NONE, WEEKLY, MONTHLY, YEARLY */
+#freq-select-list {
+	width:100px;
+	display: inline-block;
+}
+/* choose interval ie every n days/weeks/months/years   */
+
+#interval-div input, #interval-div span {
+	display: inline-block;
+	margin-left: 10px;
+	margin-right: 10px;
+}
+#interval-div input {
+	width: 50px;
+}
+#monthly-select-list {
+	width:200px;
+}
+
+
+
+/* MON - SUN select  for var byday */
+#gridOfOneWeek table, 
+#gridOfMonthdays table, 
+#gridOfWeeks table {
+	display: block;
+	width: 50%;
+	margin-top: 20px;
+}
+
+/* year grids inline, these elem are tables, not divs  */
+#gridOfMonths , 
+#gridOfMonthdays-year ,
+#gridOfWeeks-year  {
+	margin-top: 20px;
+}
+
+
+#gridOfOneWeek td, 
+#gridOfMonthdays td, 
+#gridOfWeeks td, 
+#gridOfMonths td, 
+#gridOfMonthdays-year td,
+#gridOfWeeks-year td {
+	padding: 10px;
+	background:lightgrey;
+	vertical-align:center;
+	text-align:center;
+	color:darkgrey;
+	cursor:pointer;
+
+}
+#gridOfOneWeek p, 
+#gridOfMonthdays p, 
+#gridOfWeeks p
+ {
+	display:block;
+	font-size:small;
+}
+#gridOfOneWeek .selected, 
+#gridOfMonthdays .selected, 
+#gridOfWeeks .selected, 
+#gridOfMonths .selected, 
+#gridOfMonthdays-year .selected,
+#gridOfWeeks-year .selected {
+	background: var(--colour2)
+}
+
+/*  #### MONTHLY BY DAY repeating days of the month 1-31   ######*/
+
+/*
+#gridOfMonthdays td {
+	padding: 10px;
+	background:lightgrey;
+	vertical-align:center;
+	text-align:center;
+	color:darkgrey;
+	cursor:pointer;
+}
+#gridOfMonthdays p {
+	font-size:small;
+	font-weight:bold;
+}
+#gridOfMonthdays .selected {
+	background: var(--colour2)
+}
+*/
+/*  ### select repeating days of the week in a month #########*/
+/*
+#gridOfWeeks td {
+	padding: 10px;
+	background:lightgrey;
+	vertical-align:center;
+	text-align:center;
+	color:darkgrey;
+	cursor:pointer;
+
+}
+#gridOfWeeks .selected {
+	background: var(--colour2)
+}
+
+#gridOfWeeks p {
+	font-size:small;
+	font-weight:bold;
+}
+*/
+/* ################### YEARLY repeating events => show  input month names in a table by quarter  ##################################*/
+/* grid of MoY  Jan Feb Mar etc   */
+/*
+#gridOfMonths table {
+	display: block;
+	width: 50%;
+	margin-top: 20px;
+
+}
+#gridOfMonths td {
+	padding: 10px;
+	background:lightgrey;
+	vertical-align:center;
+	text-align:center;
+	color:darkgrey;
+	cursor:pointer;
+
+}
+#gridOfMonths .selected {
+	background: var(--colour2)
+}
+*/
+/* div to choose never, n times (count) or a date (until) */
+
+
+/* ################################   TERMS select repeating events by term ## NOT IN USE AT NOV 2019 ########################### */
+.repeat-container-terms {
+
+	display:grid;
+	grid-gap:10px;
+	grid-template-columns: auto auto auto;
+	grid-auto-flow: column;
+	grid-template-rows: 40px 40px 40px 40px  40px;
+	justify-content:space-evenly;
+	margin-top:20px;
+	border:2px solid blue;
+
+}
+.repeat-container-terms input[type=checkbox] {
+	/* hide default browser checkbox */
+	display:none;
+}
+.repeat-container-terms input[type=checkbox]:checked + span {
+	  background:lightgreen;
+	  color:darkgreen;
+}
+.repeat-container-terms input[type=checkbox] + span {
+
+	  height:40px;
+	  width:50px;
+	  background:lightgrey;
+	  border: 1px solid blue;
+
+	  padding: 10px;
+	  vertical-align:center;
+	  text-align:center;
+	  color:darkgrey;
+	  font-family: 'Lato', monospace;
+	  cursor:pointer;
+}
+
+/* #############################  CALENDAR  DISPLAY UI  #########################################*/
+/* RSVP pages */
+.calendarRow {
+	width: 90%;
+	text-align: center;
+}
+.calHeader {
+	background: var(--colour2);
+}
+.calendarRow div {
+	display: inline-block;
+	width:10%;
+	height:35px;
+
+}
+.calHeader.weekend {
+	background: var(--colour6);
+}
+.time {
+	cursor:pointer;
+}
+.time.busy {
+    background: slategrey;
+    color:#090934;
+
+}
+
+.time.unselected {
+    background: var(--colour5);
+    color:#090934;
+
+}
+.time.selected {
+    background:var(--colour3);
+    color:#090934;
+    font-weight: bold;
+  }
+
+
+
+

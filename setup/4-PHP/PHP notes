@@ -1,0 +1,33 @@
+PHP notes
+The difference between `php8` and `php8-fpm` lies in how PHP is executed and served:
+
+1. **`php8` (CLI & Apache Module)**
+   - This refers to the core PHP 8 package, which includes the PHP Command Line Interface (CLI) and can also function as an Apache module (`libphp`).
+   - When running `php` scripts from the command line, this is the package that is used.
+   - If PHP is used as an Apache module (mod_php), the Apache server processes PHP scripts directly.
+
+2. **`php8-fpm` (FastCGI Process Manager)**
+   - **PHP-FPM (FastCGI Process Manager)** is a dedicated process manager for handling PHP requests via FastCGI.
+   - It is optimized for high-performance web servers like **Nginx** (which does not support `mod_php` like Apache).
+   - `php8-fpm` runs as a separate service, handling multiple requests efficiently by using a pool of worker processes.
+
+### When to Use Which?
+- **Use `php8` (CLI)** if you are running PHP scripts from the command line or using Apache with `mod_php`.
+- **Use `php8-fpm`** when running PHP with Nginx or when you need better performance/scalability with Apache using FastCGI.
+
+If you're using Nginx, **you must use `php8-fpm`** since Nginx does not support `mod_php`.
+
+to check which cli v is being used
+   in a console
+   php -v //version
+   php -m //modules
+to check which php-fpm is being used by apache
+   menu > tweak > status of the box > php.ini file button
+or
+   systemctl status php-fpm //read the vv
+   
+	# list installed v of PHP update-alternatives --list php
+	# run specific v in command line php8.1 -v   
+	# Run PHP 8.1  php8.1 script.php  or /usr/bin/php8.1 script.php
+	# switch default for command line sudo update-alternatives --config php => select one  
+

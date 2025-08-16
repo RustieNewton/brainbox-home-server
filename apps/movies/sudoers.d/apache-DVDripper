@@ -1,0 +1,3 @@
+# rip a DVD
+www-data ALL	= NOPASSWD: /bin/dump_dvd
+www-data ALL	= NOPASSWD: /usr/local/makemkv/bin/makemkvcon

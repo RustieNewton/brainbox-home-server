@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" version="1.0.2" viewmodes="maximized">
+
+    <tizen:application id="wJfsfi5g6A4.BRAINBOX" package="wJfsfi5g6A4" required_version="0.4"/>
+
+    <icon src="/images/box-72.png"/>
+
+    <name>BRAINBOX</name>
+
+    <tizen:setting pointing-device-support="disable" />
+
+    <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+	<tizen:privilege name="http://tizen.org/privilege/tv.audio"/>
+	<tizen:privilege name="http://tizen.org/privilege/tv.display"/>
+	<tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+	<tizen:privilege name="http://tizen.org/privilege/tv.window"/>
+    <tizen:profile name="tv-samsung"/>
+    <tizen:setting screen-orientation="landscape" context-menu="enable" background-support="enable" encryption="enable" install-location="auto" hwkey-event="enable"/>
+
+</widget>
+
+

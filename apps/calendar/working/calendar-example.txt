@@ -1,0 +1,82 @@
+<?php
+//get data
+$data = array(
+	array("2018-11-11 10:30:00","Cenotaph prep"),
+	array("2018-11-11 11:00:00","Cenotaph ceremony"),
+	array("2018-11-11 13:30:00","lunch"),
+	array("2018-11-11 16:45:00","Another ceremony"),
+	array("2018-11-11 18:10:00","Ceremony booze up"),
+);
+
+//assign data to dynamic var names
+foreach($data as $dayData) {
+
+	$day = date("d",strtotime($dayData[0]));
+	$hr = date("H",strtotime($dayData[0]));	
+	$id = "_".$day."_".$hr;
+	//assign data to dynamic var name
+	$$id = $dayData[1];
+	
+}
+
+$startHr = 8;
+$endHr = 19;
+$startDate = strtotime("2018-11-11 00:00:00");
+$dateNum = date("d", $startDate);
+$weekNum = date("W",$startDate);
+$dayName = date("l",$startDate);
+$monthName = date("M",$startDate);
+$yearNum = date("Y", $startDate);
+$output="";
+$startDayNum = $dateNum;
+$numOfDays = 2;
+$endDayNum = $startDayNum + $numOfDays;
+for($startDayNum; $startDayNum <= $endDayNum; $startDayNum++) {
+	
+//write table with dynamic var names inserted
+for($startHr; $startHr <= $endHr; $startHr++) {
+	
+	$a = "_" . $dateNum . "_" . $startHr;
+	if(!isset($$a)) $$a = "--";
+	$startHr = number_format($startHr, 2);
+	$output .= "
+	<div style=height:25px;background:wheat;color:darkslategrey;padding:10px>
+	<span style=font-size:10px;vertical-align:top>$startHr</span>
+	<span> {$$a}</span>
+	</div>";
+
+}
+}
+
+//write header rows
+echo 	"
+	<div style='border:red solid 2px;background:wheat;color:darkslategrey;padding:10px'>
+	$dayName $dateNum $monthName $yearNum week:$weekNum
+	</div>";
+
+echo $output;
+<?php
+//some server code to use dynamic naming of variables so that I can pre-prepare variables in a table
+//then set some data equal to a variable derived from that data, so it places the data in the table in the 
+//correct cell
+
+$data = array(
+	array("2018-11-11 10:30:00","Cenotaph prep"),
+	array("2018-11-11 11:00:00","Cenotaph ceremony"),
+	array("2018-11-11 11:30:00","Cenotaph march past"),
+);
+
+$n=0;
+foreach($data as $dayData) {
+
+	$day = date("d",strtotime($dayData[0]));
+	$hr = date("H",strtotime($dayData[0]));
+	
+	$id = "_".$day."_".$hr;
+	$$id = $dayData[1];
+	
+	echo "<div style=background:red><span>$hr</span>
+	<span> {$$id}</span></div>";
+$n++;	
+}
+echo "<br>n = $n";

@@ -1,0 +1,4 @@
+# allow apache to mount and unmount memory plugged into USB port to fixed mount point
+www-data ALL=(ALL) NOPASSWD: /usr/local/bin/brainbox/mount-usb.sh
+www-data ALL=(ALL) NOPASSWD: /usr/local/bin/brainbox/unmount-usb.sh
+

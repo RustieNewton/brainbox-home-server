@@ -1,0 +1,2 @@
+#force a test of logrotate
+sudo logrotate -f /etc/logrotate.d/shutdownBtn

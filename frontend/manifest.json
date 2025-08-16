@@ -1,0 +1,51 @@
+{
+  "lang": "en",
+  "name": "Brainbox Home Server",
+  "short_name": "Brainbox",
+  "version":"0.4",
+  "description": "Your household data and devices at your fingertips",
+  "theme_color": "#448D76",
+  "background_color": "#448D76",
+  "display": "standalone",
+  "start_url": "/index.php",
+  "id": "/index.php",
+  "scope": "/",
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "icons": [
+		{
+		  "src": "images/box-72.png", 
+		  "sizes": "72x72",
+		  "type": "image/png"
+		},
+		{
+		  "src": "images/box-144.png", 
+		  "sizes": "144x144", 
+		  "type": "image/png"
+		},
+		{
+			"src": "images/maskable_icon_x192.png",
+			"sizes": "192x192",
+			"type": "image/png"
+		},
+ 		{
+		  "src": "images/box-512.png", 
+		  "sizes": "512x512", 
+		  "type": "image/png"
+		}
+	],
+	"screenshots": [
+    {
+      "src": "/images/screenshot1.png",
+      "type": "image/png",
+      "sizes": "635x829",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/images/screenshot2.png",
+      "type": "image/jpg",
+      "sizes": "1192x668",
+      "form_factor": "wide"
+    }
+  ]
+}

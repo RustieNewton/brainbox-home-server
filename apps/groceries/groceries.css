@@ -1,0 +1,245 @@
+/* groceries styling */
+/* GROCERIES list groceriesGenerateList.php  with groceries-list.js */
+/* smartphones, iPhone, portrait 480x320 phones */
+
+/*  ~~~~~~~~~~~~~~~~~~ front page DISPLAYED things    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
+/* header elem for aisle names*/
+.sectionHeader {
+		display: block;
+		width: 100%;
+		padding: 5px;
+		background: var(--colour6 );
+		color: var(--colour2 );
+		font-weight: bold;
+	}
+#navbar {
+		/* some is element inline, because css loads after page , get flashing */
+		background: var(--colour5);
+		color: var(--colour1);
+		height: auto;
+		padding: 10px;
+		cursor: pointer;
+	}
+/* list container for <span> items */
+#grocery-list-output {
+		overflow-x: auto;
+		overflow-y: hidden;
+	}
+/* item container, and message container */
+.grocery-list-item, .grocery-list-message {
+		margin: 0;
+		width:100%;
+		border-bottom: 1px grey solid;
+		padding: 10px 10px;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		font-size: 16px;
+		cursor:pointer;
+	}
+.grocery-list-item img {
+		height: 60px;
+		width: 80px;
+		border: 1px solid green;
+	}
+
+/* menu navigation  */
+#main-menu-modal {
+		z-index: 1;
+		cursor: pointer;
+	}
+#main-menu-modal select {
+		display: block;
+		margin-bottom: 5px;
+		width: 100%;
+	}
+#main-menu-modal div {
+		width: 100%;
+		border-bottom: 1px dotted var(--colour2);
+		text-align: center;
+		font-size: 30px;
+		color: var(--colour1);
+	}
+#main-menu-modal span {
+		display: block;
+		width: 100%;
+		border-bottom: 1px dotted var(--colour2);
+		text-align: center;
+		font-size: 30px;
+		color: var(--colour1);
+	}
+#main-menu-modal button {
+		display: block;
+		margin-bottom: 5px;
+		width: 100%;
+		padding: 10px;
+		color: var(--colour5);
+	}
+#main-menu-modal small {
+		display: block;
+		margin-bottom: 5px;
+		width: 100%;
+		text-align: center;
+		padding: 10px;
+	}
+#main-menu-modal input {
+		display: block;
+		margin-bottom: 5px;
+		width: 100%;
+		height: 35px;
+	}
+/* close modal btn applies to nav modal and ui modals  */
+.close-modal-btn  {
+		margin-right: 20px;
+		font-size:50px;
+		color: var(--colour4);
+		cursor: pointer;
+	}
+
+/* modals for adding, checkout etc, hardcoded in groceriesApp.php html */
+#ui-modals input[type="text"] {
+		display: block;
+		width: 90%;
+		margin: 2px 10px 3px 10px; /* clockwise from N, top right bottom left */
+		font-size: 20px;
+		color: var(--textcolour2 );
+	}
+#ui-modals input[type="number"]  {
+		width: 50%;
+		margin: 2px 10px 3px 10px; /* clockwise from N, top right bottom left */
+		font-size: 20px;
+		color: var(--textcolour2 );
+	}
+#ui-modals label {
+		margin: 2px 10px 3px 10px; /* clockwise from N, top right bottom left */
+	}
+#ui-modals button {
+		width: 90%;
+		margin: 2px 10px 3px 10px; /* clockwise from N, top right bottom left */
+		width: 90%;
+		font-size: 20px;
+		background: var(--colour2);
+		color: var(--colour5);
+	}
+#ui-modals p {
+		font-weight: bold;
+	}
+#ui-modals #smart-weeks, #ui-modals #smart-days {
+		width: 150px;
+		font-size: 25px;
+	}
+
+/*  ~~~~~~~~~~~~~~~~~~~  ITEM MODAL   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+#item-modal-output input[type="text"] {
+		z-index: 2;
+		width: 100%;
+		font-size: 15px;
+		border: none;
+		border-bottom: 2px solid var(--colour4);
+		padding: 5px;
+		margin-bottom: 10px;
+	}
+#item-modal-output input[type="number"] {
+		width: 100px;
+		font-size: 15px;
+	}
+#item-modal-output select {
+		width: 100%;
+		font-size: 15px;
+	}
+#item-modal-output button {
+		width: 100%;
+		color: var(--colour5);
+		font-size: 15px;
+		margin-bottom: 3px;
+	}
+#item-modal-output .rate-emoji {
+		cursor: pointer;
+		font-size: 20px;
+		color: red;
+	}
+#item-modal-output hr {
+		color: var(--colour1);
+	}
+#item-modal-output small {
+		display:block;
+	}
+
+/* clear buttons */
+.clear-q, .clear-ipp, .zero-the-weight, .zero-the-volume, .zero-the-cost, .zero-the-length {
+	display: inline-block;
+	margin: 5px;
+	background: var(--colour2);
+	padding: 10px;
+	color: white;
+	cursor: pointer;
+}
+/* change values button */
+.grocery-number-btn, .change-weight-btn, .change-volume-btn, .change-ipp-btn, .change-length-btn, .change-cost-btn, .change-icbw-btn {
+	display: inline-block;
+	background: var(--colour1);
+	padding: 10px;
+	color: var(--colour5);
+	min-width: 35px;
+	min-height: 35px;
+	cursor: pointer;
+}
+
+/* measures input styling in add and input modals */
+#quantity-section .change-q-btn {
+  display: inline-block;
+  height: 40px;
+  border: 1px solid blue;
+  border-radius: 5px;
+  cursor: pointer;
+  background: grey;
+  width: 40px;
+  text-align: center;
+  font-size: 1em;
+}
+#cost-section input, #quantity-section input, #ipp-section input, #weight-section input, #volume-section input, #length-section input {
+
+  	max-width: 30%;
+  	font-size: xx-large;
+  	padding: 10px;
+  	background: none;
+}
+
+#get-related-pricing {
+	box-shadow: 4px 4px 8px 1px slategray;
+	height: 35px;
+	background: var( --colour3);
+	border-radius: 5px;
+	border: none;
+}
+/* nb cost section buttons are styled by class */
+
+@media (min-width:320px)  {
+
+}
+/* portrait e-readers (Nook/Kindle), smaller tablets @ 600 or @ 640 wide. */
+@media (min-width:481px)  {  
+	.modal-item {
+		font-size: 2em;
+	}
+	#item-modal-output{
+		width:95%;
+	}
+
+}
+/* portrait tablets, portrait iPad, landscape e-readers, landscape 800x480 or 854x480 phones */
+@media (min-width:641px)  {  
+	
+}
+/* tablet, landscape iPad, lo-res laptops ands desktops */
+@media (min-width:961px)  {  
+	
+}
+/* big landscape tablets, laptops, and desktops */
+@media (min-width:1025px) {  
+	
+}
+/* hi-res laptops and desktops */
+@media (min-width:1281px) {  
+
+}

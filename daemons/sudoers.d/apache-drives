@@ -1,0 +1,3 @@
+# allow apache to mount a drive or unmount on the fs, or eject ROM
+# use a wrapper as apache user has limited priv
+www-data ALL=(ALL) NOPASSWD: /usr/local/bin/brainbox/ejectROM-wrapper.sh

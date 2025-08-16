@@ -1,0 +1,97 @@
+/*
+	documents.css
+*/
+#items-container {
+	display: grid;
+	grid-gap: 10px;
+	grid-template-columns: auto auto ; /* 2 boxes wide  */
+    padding: 5px;
+}
+#items-container span {
+    height: 40px;
+    margin-top: 5px;
+}
+#items-container button {
+    margin-top: 5px;
+    max-width: 50px;
+    height: 40px;
+    border: none;
+    background: var(--colour4);
+}
+
+#search-input {
+    margin-top: 5px;
+    height: 40px;
+    width: 100%;
+    border-style: solid;
+    border-left: 4px solid var(--colour2);
+}
+#folders-select {
+    width: 100%;
+    height: 40px;
+    margin-top: 5px;
+}
+/* modal */
+.open-modal-btn {
+    background: var(--colour4);
+    border-radius: 5px;
+    border: none;
+    padding: 8px 16px;
+}
+.close-modal-btn {
+    background: var(--colour4);
+    border-radius: 5px;
+}
+.bb-modal-container.test {
+    animation: fadeNavMenuIn 1s;
+}
+.bb-modal-content input[type=text] {
+    width: 100%;
+    height: 35px;
+}
+.bb-modal-content #done {
+    background: var(--colour1);
+}
+.bb-modal-content #update {
+    background: var(--colour2);
+}
+.bb-modal-content #delete {
+    background: var(--colour7);
+}
+.bb-modal-content #getList {
+    background: var(--colour4 );
+}
+.bb-input {
+    margin-top: 5px;
+    padding: 3px;
+    width: 100%;
+    height: 40px;
+    border-left: 2px solid var(--colour2);
+}
+.bb-select {
+    margin-top: 5px;
+    padding: 3px;
+    width: 100%;
+    height: 40px;
+    font-size: 2vh;
+}
+
+/* ######################################### CMS LETTER styling */
+p.small {
+	line-height: 80%;
+}
+/* draggable div  CMSdisplayLetter ########################## */
+#dragDiv {
+    position: absolute;
+    z-index: 9;
+/*    background-color: #f1f1f1; */
+    text-align: left;
+/*    border: 1px solid #d3d3d3; */
+}
+
+#dragDivheader {
+    padding: 10px;
+    cursor: move;
+    z-index: 10;
+}
+
